@@ -5,13 +5,19 @@ Welcome to the websphere-and-liberty wiki!
 We are assembling all content on Liberty and migrating from WebSphere to Liberty. Please add **any** resources you are aware of. If there are any topics not covered here, please add them to the bottom of the table.
 
 
-| Topic | Sub-Topic | Resources available (description, link, and type)|
-| --- | --- |--- |
-| 'example' |  | www.ibm.com (website, landing page to content) |
-| Liberty overview | --- |  |
-| Liberty overview  | Architecture  | [add]  |
-| Differences between Liberty and WebSphere   | --- |  |
-| Differences between Liberty and WebSphere | Architecture  | [add]  |
+## Liberty Overview
+| Topic |  Resources available (description, link, and type)|
+| --- | --- |
+| 'example' | www.ibm.com (website, landing page to content) |
+| Liberty overview - Architecture  | [add]  |
+
+
+## Differences between Liberty and WebSphere
+| Topic | Resources available (description, link, and type)|
+| --- | --- |
+| 'example'  | www.ibm.com (website, landing page to content) |
+
+| Differences between Liberty and WebSphere - Architecture  | [add]  |
 | Differences between Liberty and WebSphere |  Operations | [add]  |
 | Differences between Liberty and WebSphere |  Operations: Moving from Admin Console to Liberty admin center, EAseJ, MoRE, etc.  | [add]  |
 | Differences between Liberty and WebSphere |  Open Liberty and deployment solutions   | [add] |
