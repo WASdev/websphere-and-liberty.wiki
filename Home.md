@@ -24,7 +24,7 @@ We are assembling all content on Liberty and migrating from WebSphere to Liberty
 | Resources available for migration |  | |[add resources here]|
 | Resources available for migration | AMA, Dev Tools, WCA4J...  | |[add resources here]|
 | Resources available for migration | Client Engineering for first app and complex apps   | |[add resources here]|
-| Step by step for migration  |  | |[add resources here] |
+| Step by step for migration  |  | [add resources here] |
 
 | Step by step for migration  | Beginner steps on getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers)  | |[add resources here] |
 | Step by step for migration  |  Scanning estate and choosing an application for migration, create migration plan   | |[add resources here] |
