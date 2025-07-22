@@ -50,9 +50,9 @@ We are assembling all content on Liberty and migrating from WebSphere to Liberty
 | Beginner steps on getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers) |[add resources here] |
 | Scanning estate and choosing an application for migration, create migration plan  |[add resources here] |
 | Planning migration  |[add resources here] |
-| Planning migration - **Follow migration plan in AMA** (show examples or what it provides)   | |[add resources here] |
-| Planning migration - **Tips: sequence and “how” for known cases**   | |[add resources here] |
-| Planning migration -  Tips: sequence and “how” for known cases - **Migrate and then update Java version**   | |[add resources here] |
+| Planning migration - **Follow migration plan in AMA** (show examples or what it provides) |[add resources here] |
+| Planning migration - **Tips: sequence and “how” for known cases**  |[add resources here] |
+| Planning migration -  Tips: sequence and “how” for known cases - **Migrate and then update Java version** |[add resources here] |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them |[add resources here] |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Transaction management** |[add resources here] |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Managing Deployment Scripts without WAS ND**    |[add resources here] | 
