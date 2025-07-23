@@ -29,7 +29,7 @@ We are assembling all content on Liberty and migrating from WebSphere to Liberty
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
 | 'example'  | www.ibm.com (website, landing page to content) |
-| Build a new app (to get to know Liberty)  | [Getting Started with Open Liberty guide](https://openliberty.io/guides/getting-started.html)  |
+| Build a new app (to get to know Liberty)  | [Getting Started with Open Liberty](https://openliberty.io/guides/getting-started.html) (developer guide on openliberty.io)  |
 | Start with new app to learn Liberty. Database related guide, Transaction etc. - bootcamp level, helloworld app.  | [add] |
 | 
 | Values of Liberty (in action) | [add]  |
