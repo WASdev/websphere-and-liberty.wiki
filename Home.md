@@ -55,6 +55,8 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Planning migration - **Follow migration plan in AMA** (show examples or what it provides) |[add resources here] |
 | Planning migration - **Tips: sequence and “how” for known cases**  |[add resources here] |
 | Planning migration -  Tips: sequence and “how” for known cases - **Migrate and then update Java version** |[add resources here] |
+| Planning migration -  Tips: sequence and “how” for known cases - **Types of issues the report covers and doesn't cover** |[add resources here] |
+| Planning migration -  Tips: sequence and “how” for known cases - **Where to start when you receive the report** |[add resources here] |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them |[add resources here] |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Transaction management** |[add resources here] |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Managing Deployment Scripts without WAS ND**    |[add resources here] | 
