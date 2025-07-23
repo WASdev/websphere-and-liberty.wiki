@@ -2,7 +2,8 @@ Welcome to the websphere-and-liberty wiki!
 
 
 # Request
-We are assembling all content on Liberty and migrating from WebSphere to Liberty. Please add **any** resources you are aware of. If there are any topics not covered here, please add them to the bottom of the table.
+We are assembling **all** content on Liberty and migrating from WebSphere to Liberty. Please add **any** resources you are aware of. If there are any topics not covered here, please add them to the bottom of the table.
+_If you are aware of any resources that aren't listed, please add them, even if the topic is covered by another resource_
 
 
 ## Liberty Overview
