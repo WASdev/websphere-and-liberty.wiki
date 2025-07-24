@@ -32,7 +32,6 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | 'example'  | www.ibm.com (website, landing page to content) |
 | Build a new app (to get to know Liberty)  | [Getting Started with Open Liberty](https://openliberty.io/guides/getting-started.html) (developer guide on openliberty.io) <br>[add more resources here] |
 | Start with new app to learn Liberty. Database related guide, Transaction etc. - bootcamp level, helloworld app.  | [add] |
-| 
 | Values of Liberty (in action) | [add]  |
 
 ## Resources available for migration
