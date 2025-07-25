@@ -22,7 +22,8 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Why Liberty | [6 Reasons for WebSphere Liberty (IBM Developer)](https://developer.ibm.com/articles/6-reasons-why-open-liberty-is-an-ideal-choice-for-developing-and-deploying-microservices/); [Why cloud-native developers love Liberty (IBM Developer)](https://developer.ibm.com/articles/why-cloud-native-java-developers-love-liberty/) |
 | Why Liberty - operations | [Effortless updates require a zero-migration policy (Foojay.io)](https://foojay.io/today/effortless-updates-zero-migration/); [Zero migration](https://openliberty.io/docs/latest/zero-migration-architecture.html) |
 | Why Liberty - performance | [Five Java Developer Must-Haves for Ultra-Fast Startup Solutions (DZone.com)](https://dzone.com/articles/five-java-developer-must-haves-for-ultra-fast-star); [Java Virtual Threads: A Case Study (InfoQ.com)](https://www.infoq.com/articles/java-virtual-threads-a-case-study/) |
-| Why Liberty - developers | [Dev mode](https://openliberty.io/docs/latest/development-mode.html); [Liberty Tools in Visual Studio Code (Foojay.io)](https://foojay.io/today/effective-cloud-native-development-open-liberty-vs-code/); [Liberty Tools in Eclipse IDE (Foojay.io)](https://foojay.io/today/effective-cloud-native-development-eclipse-ide-open-liberty/); [Liberty Tools in IntelliJ IDE (Foojay.io)](https://foojay.io/today/effective-cloud-native-java-app-development-with-open-liberty-in-intellij-idea/); [Liberty developer guides](https://openliberty.io/guides/) |
+| Why Liberty - developers | [Dev mode](https://openliberty.io/docs/latest/development-mode.html); [Dev mode video](https://youtu.be/QDLEr0mTwxM?si=hMhzBI6fIzi_Z751); 
+[Easily enhance your modernized Java EE applications with Liberty and dev mode (video)](https://youtu.be/XBW7RUdwb-0?si=EqCs8DYz-a1D7kdM); [Liberty Tools in Visual Studio Code (Foojay.io)](https://foojay.io/today/effective-cloud-native-development-open-liberty-vs-code/); [Developer Deep Dive of Liberty Tools for Visual Studio Code](https://youtu.be/TOfQi-C8AEU?si=BPCi9OG3Ip6hDQPS) (we also have several short snippets of this video);[Liberty Tools in Eclipse IDE (Foojay.io)](https://foojay.io/today/effective-cloud-native-development-eclipse-ide-open-liberty/); [Liberty Tools in IntelliJ IDE (Foojay.io)](https://foojay.io/today/effective-cloud-native-java-app-development-with-open-liberty-in-intellij-idea/); [Developer Deep Dive of Liberty Tools for IntelliJ IDEA (video)](https://youtu.be/O-dN3yHSPdQ?si=3vB7YTgNlmlpDu2f); [Liberty developer guides](https://openliberty.io/guides/) |
 | WebSphere Liberty and Open Liberty | [WebSphere Liberty built on Open Liberty (Liberty docs)](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) |
 
 
@@ -55,12 +56,11 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
 | 'example'  | www.ibm.com (website, landing page to content) |
-| Resources available for migration |[add resources here]|
+| Resources available for migration | [Migration info in WebSphere docs](https://www.ibm.com/docs/en/was-liberty/base?topic=migrating-applications-liberty) |
 | Resources available for migration: AMA |[add resources here]|
 | Resources available for migration: Dev Tools |[add resources here]|
 | Resources available for migration: WCA4J |[add resources here]|
 | Client Engineering for first app and complex apps  |[add resources here]|
-| Migration overview and planning | [Migration planning docs](https://www.ibm.com/docs/en/was-liberty/base?topic=migrating-applications-liberty) |
 
 
 ## Step by step migration
@@ -80,7 +80,7 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Transaction management** |[add resources here] |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Managing Deployment Scripts without WAS ND**    |[add resources here] | 
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Deploying Liberty on VM’s (Collectives or HTTP Proxy)**  |[add resources here] | 
-| Planning migration: Issues to look out for, differences between WebSphere and Liberty and how to handle them - **Transaction Propagation between Remote EJB’s not supported**   |[add resources here] | 
+| Planning migration: Issues to look out for, differences between WebSphere and Liberty and how to handle them - **Transaction Propagation between Remote EJB’s not supported**   |[add resources here] Laura is writing blog post. Will add when published. | 
 
 
 
@@ -90,9 +90,10 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | 'example'  | www.ibm.com (website, landing page to content) |
 | OSS libraries |[add resources here] | 
 | Open Liberty case studies | [Migrating our apps to microservices on Open Liberty](https://openliberty.io/blog/2019/12/17/production-experience-open-liberty.html) (there was a more up-to-date one about this, post-modernisation, but it's gone offline - I'll see if I can find a copy of it from Emily or Claudia); [Open Liberty in Action - Primeur’s data integration platform](https://openliberty.io/blog/2023/09/20/Primeur.html) | 
-| WebSphere Liberty case studies|[add resources here] Laura will check Claudia's list| 
+| WebSphere Liberty case studies|[add resources here] Laura will check Claudia's public list| 
 | Training - developers | [Liberty Developer Essentials badge](https://www.credly.com/org/ibm/badge/liberty-developer-essentials) (free badge developers can earn through Credly); [IBM Certified Developer – Cloud Native Java with IBM Liberty](https://www.ibm.com/training/certification/ibm-certified-developer-cloud-native-java-with-ibm-liberty-2023-C9004800) (certification exam) |
 | Training - operations | [Liberty: Installation and Multi-Server Management](https://www.ibm.com/training/course/liberty-installation-and-multi-server-management-ZA191G) |
 | Documentation | [Liberty docs (apply to Open Liberty and WebSphere Liberty](https://openliberty.io/docs/latest/overview.html); [WebSphere Liberty docs (for features only available in WebSphere Liberty)](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-where-find-liberty-documentation) |
 | What's new in Liberty? | [Open Liberty release blog posts](https://openliberty.io/guides/); [Quarterly webinars](https://community.ibm.com/community/user/groups/community-home/recent-community-events?communitykey=5c4ba155-561a-4794-9883-bb0c6164e14e); [Open Liberty LinkedIn page](https://www.linkedin.com/company/openlibertyio) |
 | Online forums | [WebSphere & Liberty](https://community.ibm.com/community/user/communities/community-home?CommunityKey=5c4ba155-561a-4794-9883-bb0c6164e14e); [WebSphere & Liberty Customer Advisory Board (CAB)](https://community.ibm.com/community/user/groups/community-home?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=groupdetails) |
+| Videos | Laura has backups of some, inc ExpertTV, but probably need updating? (internal) |
