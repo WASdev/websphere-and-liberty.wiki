@@ -33,7 +33,7 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Build a new app (to get to know Liberty)  | [Getting Started with Open Liberty](https://openliberty.io/guides/getting-started.html) (developer guide on openliberty.io) <br>[add more resources here] |
 | Start with new app to learn Liberty. Database related guide, Transaction etc. - bootcamp level, helloworld app.  | [add] |
 | Values of Liberty (in action) | [How to package your cloud-native Java application for rapid startup (OpenLiberty.io)](https://openliberty.io/blog/2023/06/29/rapid-startup-instanton.html)  |
-| Special cases: Springboot on Liberty   | [How to Containerize Your Spring Boot Application for Rapid Startup (DZone.com)](https://dzone.com/articles/containerize-spring-boot-app-for-rapid-startup) |
+| Special cases: Springboot on Liberty   | [How to Containerize Your Spring Boot Application for Rapid Startup (DZone.com)](https://dzone.com/articles/containerize-spring-boot-app-for-rapid-startup); [Running a Spring Boot 3.x application WAR file on Liberty](https://openliberty.io/blog/2024/05/01/spring-boot-3.html); [all Spring Boot blog posts on openliberty.io](https://openliberty.io/blog/?search=spring) |
 
 
 
@@ -60,6 +60,7 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Resources available for migration: Dev Tools |[add resources here]|
 | Resources available for migration: WCA4J |[add resources here]|
 | Client Engineering for first app and complex apps  |[add resources here]|
+| Migration overview and planning | [Migration planning docs](https://www.ibm.com/docs/en/was-liberty/base?topic=migrating-applications-liberty) |
 
 
 ## Step by step migration
