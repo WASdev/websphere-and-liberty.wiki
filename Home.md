@@ -11,7 +11,24 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | --- | --- |
 | 'example' | www.ibm.com (website, landing page to content) |
 | Liberty overview - Architecture  | [add]  |
-| Open Liberty and deployment solutions   | [add] |
+| Liberty and deployment solutions   | [add] |
+| Liberty and deployment solutions: Open Liberty   | [add] |
+| Liberty and deployment solutions: Liberty on containers   | [add] |
+| Liberty and deployment solutions: Liberty on VMs   | [add] |
+| Liberty and deployment solutions: EaseJ   | [add] |
+| Liberty and deployment solutions: MoRE   | [add] |
+| Liberty and deployment solutions: EAR   | [add] |
+| Economics of Liberty   | Being worked on by Mac and Seongwook |
+
+## Build a new app (to get to know Liberty)
+| Topic | Resources available (description, link, and type)|
+| --- | --- |
+| 'example'  | www.ibm.com (website, landing page to content) |
+| Build a new app (to get to know Liberty)  | [Getting Started with Open Liberty](https://openliberty.io/guides/getting-started.html) (developer guide on openliberty.io) <br>[add more resources here] |
+| Start with new app to learn Liberty. Database related guide, Transaction etc. - bootcamp level, helloworld app.  | [add] |
+| Values of Liberty (in action) | [add]  |
+| Special cases: Springboot on Liberty   | [add] |
+
 
 
 ## Differences between Liberty and WebSphere
@@ -26,20 +43,16 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Hint to differences to look for (more below under "step by step migration") | [add resources here]|
 
 
-## Build a new app (to get to know Liberty)
-| Topic | Resources available (description, link, and type)|
-| --- | --- |
-| 'example'  | www.ibm.com (website, landing page to content) |
-| Build a new app (to get to know Liberty)  | [Getting Started with Open Liberty](https://openliberty.io/guides/getting-started.html) (developer guide on openliberty.io) <br>[add more resources here] |
-| Start with new app to learn Liberty. Database related guide, Transaction etc. - bootcamp level, helloworld app.  | [add] |
-| Values of Liberty (in action) | [add]  |
+
 
 ## Resources available for migration
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
 | 'example'  | www.ibm.com (website, landing page to content) |
 | Resources available for migration |[add resources here]|
-| AMA, Dev Tools, WCA4J...  |[add resources here]|
+| Resources available for migration: AMA |[add resources here]|
+| Resources available for migration: Dev Tools |[add resources here]|
+| Resources available for migration: WCA4J |[add resources here]|
 | Client Engineering for first app and complex apps  |[add resources here]|
 
 
@@ -64,11 +77,11 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 
 
 
-## Other topics not covered
+## Other topics (not covered above regardless if there are existing resources)
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
 | 'example'  | www.ibm.com (website, landing page to content) |
-| [add topic] |[add resources here] | 
+| OSS libraries |[add resources here] | 
 | [add topic] |[add resources here] | 
 | [add topic] |[add resources here] | 
 | [add topic] |[add resources here] | 
