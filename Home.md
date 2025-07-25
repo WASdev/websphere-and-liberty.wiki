@@ -20,6 +20,7 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Liberty and deployment solutions: EAR   | [add] |
 | Economics of Liberty   | Being worked on by Mac and Seongwook |
 | Why Liberty | [6 Reasons for WebSphere Liberty (IBM Developer)](https://developer.ibm.com/articles/6-reasons-why-open-liberty-is-an-ideal-choice-for-developing-and-deploying-microservices/); [Why cloud-native developers love Liberty (IBM Developer)](https://developer.ibm.com/articles/why-cloud-native-java-developers-love-liberty/); [Effortless updates require a zero-migration policy (Foojay.io)](https://foojay.io/today/effortless-updates-zero-migration/); [Five Java Developer Must-Haves for Ultra-Fast Startup Solutions (DZone.com)](https://dzone.com/articles/five-java-developer-must-haves-for-ultra-fast-star); [Java Virtual Threads: A Case Study (InfoQ.com)](https://www.infoq.com/articles/java-virtual-threads-a-case-study/) |
+| Liberty Tools (IDE support) |  [Effective Cloud-Native Development with Open Liberty in Visual Studio Code (Foojay.io)](https://foojay.io/today/effective-cloud-native-development-open-liberty-vs-code/); [Effective cloud-native Java app development with Open Liberty in the Eclipse IDE (Foojay.io)](https://foojay.io/today/effective-cloud-native-development-eclipse-ide-open-liberty/); [Effective cloud-native Java app development with Open Liberty in the IntelliJ IDE (Foojay.io)](https://foojay.io/today/effective-cloud-native-java-app-development-with-open-liberty-in-intellij-idea/) |
 
 
 ## Build a new app (to get to know Liberty)
