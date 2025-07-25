@@ -19,6 +19,8 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Liberty and deployment solutions: MoRE   | [add] |
 | Liberty and deployment solutions: EAR   | [add] |
 | Economics of Liberty   | Being worked on by Mac and Seongwook |
+| Why Liberty | [6 Reasons for WebSphere Liberty (IBM Developer)](https://developer.ibm.com/articles/6-reasons-why-open-liberty-is-an-ideal-choice-for-developing-and-deploying-microservices/); [Why cloud-native developers love Liberty (IBM Developer)](https://developer.ibm.com/articles/why-cloud-native-java-developers-love-liberty/); [Effortless updates require a zero-migration policy (Foojay.io)](https://foojay.io/today/effortless-updates-zero-migration/); [Five Java Developer Must-Haves for Ultra-Fast Startup Solutions (DZone.com)](https://dzone.com/articles/five-java-developer-must-haves-for-ultra-fast-star); [Java Virtual Threads: A Case Study (InfoQ.com)](https://www.infoq.com/articles/java-virtual-threads-a-case-study/) |
+
 
 ## Build a new app (to get to know Liberty)
 | Topic | Resources available (description, link, and type)|
@@ -26,8 +28,8 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | 'example'  | www.ibm.com (website, landing page to content) |
 | Build a new app (to get to know Liberty)  | [Getting Started with Open Liberty](https://openliberty.io/guides/getting-started.html) (developer guide on openliberty.io) <br>[add more resources here] |
 | Start with new app to learn Liberty. Database related guide, Transaction etc. - bootcamp level, helloworld app.  | [add] |
-| Values of Liberty (in action) | [add]  |
-| Special cases: Springboot on Liberty   | [add] |
+| Values of Liberty (in action) | [How to package your cloud-native Java application for rapid startup (OpenLiberty.io)](https://openliberty.io/blog/2023/06/29/rapid-startup-instanton.html)  |
+| Special cases: Springboot on Liberty   | [How to Containerize Your Spring Boot Application for Rapid Startup (DZone.com)](https://dzone.com/articles/containerize-spring-boot-app-for-rapid-startup) |
 
 
 
