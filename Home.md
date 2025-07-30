@@ -80,6 +80,7 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Managing Deployment Scripts without WAS ND**    |[add resources here] | 
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Deploying Liberty on VM’s (Collectives or HTTP Proxy)**  |[add resources here] | 
 | Planning migration: Issues to look out for, differences between WebSphere and Liberty and how to handle them - **Transaction Propagation between Remote EJB’s not supported**   |[add resources here] Laura is writing blog post. Will add when published. | 
+| Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **How to configure Hardware Security Module (HSM) on z/OS on IBM Java on Liberty**    |[add resources here] | 
 
 
 
