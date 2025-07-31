@@ -90,7 +90,7 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | --- | --- |
 | 'example'  | www.ibm.com (website, landing page to content) |
 | OSS libraries |[add resources here] | 
-| Open Liberty case studies | [Migrating our apps to microservices on Open Liberty](https://openliberty.io/blog/2019/12/17/production-experience-open-liberty.html) (there was a more up-to-date one about this, post-modernisation, but it's gone offline - I'll see if I can find a copy of it from Emily or Claudia); [Open Liberty in Action - Primeur’s data integration platform](https://openliberty.io/blog/2023/09/20/Primeur.html) | 
+| Open Liberty case studies | [Modernizing Software Architecture with MicroProfile and Open Liberty](https://www.ibm.com/case-studies/blog/modernizing-software-architecture-with-microprofile-and-open-liberty); [Open Liberty in Action - Primeur’s data integration platform](https://openliberty.io/blog/2023/09/20/Primeur.html) | 
 | WebSphere Liberty case studies|[add resources here] Laura will check Claudia's public list| 
 | Training - developers | [Liberty Developer Essentials badge](https://www.credly.com/org/ibm/badge/liberty-developer-essentials) (free badge developers can earn through Credly); [IBM Certified Developer – Cloud Native Java with IBM Liberty](https://www.ibm.com/training/certification/ibm-certified-developer-cloud-native-java-with-ibm-liberty-2023-C9004800) (certification exam) |
 | Training - operations | [Liberty: Installation and Multi-Server Management](https://www.ibm.com/training/course/liberty-installation-and-multi-server-management-ZA191G) |
