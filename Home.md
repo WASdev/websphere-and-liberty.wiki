@@ -12,8 +12,8 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | 'example' | www.ibm.com (website, landing page to content) |
 | Liberty overview - Architecture  | [add]  |
 | Liberty and deployment solutions   | [add] |
-| Liberty and deployment solutions: Open Liberty   | [add] |
-| Liberty and deployment solutions: Liberty on containers   | [add] |
+| Liberty and deployment solutions: Open Liberty   | [Open Liberty cloud deployment guides](https://openliberty.io/guides/#cloud_deployment) |
+| Liberty and deployment solutions: Liberty on containers   | [Running WebSphere Liberty in a container (docs)](https://www.ibm.com/docs/en/was-liberty/base?topic=running-websphere-liberty-in-container) |
 | Liberty and deployment solutions: Liberty on VMs   | [add] |
 | Liberty and deployment solutions: EaseJ   | [add] |
 | Liberty and deployment solutions: MoRE   | [add] |
