@@ -9,7 +9,6 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 ## Liberty Overview
 | Topic |  Resources available (description, link, and type)|
 | --- | --- |
-| 'example' | www.ibm.com (website, landing page to content) |
 | Liberty overview - Architecture  | [add]  |
 | Liberty and deployment solutions   | [add] |
 | Liberty and deployment solutions: Open Liberty   | [Open Liberty cloud deployment guides](https://openliberty.io/guides/#cloud_deployment); [Kubernetes guides](https://openliberty.io/guides/#kubernetes) |
@@ -40,7 +39,7 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 ## Differences between Liberty and WebSphere
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
-| Differences between Liberty and WebSphere - Architecture  | [add resources here] |
+| Differences between Liberty and WebSphere - Architecture  | [Liberty features overview](https://openliberty.io/docs/latest/reference/feature/feature-overview.html); [Liberty server config overview](https://openliberty.io/docs/latest/reference/config/server-configuration-overview.html); [Liberty directories and properties](https://openliberty.io/docs/latest/reference/directory-locations-properties.html); [Liberty architecture](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture);  [Liberty architecture (redbook p8-20)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf); [WebSphere architecture](https://www.ibm.com/docs/en/was/9.0.5?topic=websphere-application-server-overview); [WebSphere architecture (redbook p8-17)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248048.pdf) |
 | Differences between Liberty and WebSphere - Operations | [add resources here] |
 | Operations: Moving from Admin Console to Liberty admin center, EAseJ, MoRE, etc.  | [add resources here]|
 | Technical    | [add] |
