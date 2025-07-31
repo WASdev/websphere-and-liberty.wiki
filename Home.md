@@ -65,7 +65,6 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 ## Step by step migration
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
-| 'example'  | www.ibm.com (website, landing page to content) |
 | Step by step for migration  | [add resources here] |
 | Beginner steps on getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers) |[add resources here] |
 | Scanning estate and choosing an application for migration, create migration plan  |[add resources here] |
@@ -75,13 +74,14 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Planning migration -  Tips: sequence and “how” for known cases - **Migrate and then update Java version** |[add resources here] |
 | Planning migration -  Tips: sequence and “how” for known cases - **Types of issues the report covers and doesn't cover** |[add resources here] |
 | Planning migration -  Tips: sequence and “how” for known cases - **Where to start when you receive the report** |[add resources here] |
+| "I've got the AMA bundle, what do I do with it?" | [add here] |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them |[add resources here] |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Transaction management** |[add resources here] |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Managing Deployment Scripts without WAS ND**    |[add resources here] | 
-| Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Deploying Liberty on VM’s (Collectives or HTTP Proxy)**  |[add resources here] | 
+| Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Deploying Liberty on VM’s (Collectives or HTTP Proxy)**  | [Kevin's lab](https://techzone.ibm.com/collection/64073133d59dc60018783816) (internal) | 
 | Planning migration: Issues to look out for, differences between WebSphere and Liberty and how to handle them - **Transaction Propagation between Remote EJB’s not supported**   |[add resources here] Laura is writing blog post. Will add when published. | 
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **How to configure Hardware Security Module (HSM) on z/OS on IBM Java on Liberty**    |[add resources here] | 
-| Hands-on demos/labs | [Tech Zone demos, VMs, presentations](https://techzone.ibm.com/collection/64073133d59dc60018783816) (internal) |
+| Hands-on demos/labs | [Tech Zone demos, VMs, presentations](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to VMs](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to OCP](https://techzone.ibm.com/collection/liberty-container-deployment-with-cp4apps-on-openshift-pot) (internal) |
 
 
 
