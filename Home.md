@@ -75,7 +75,7 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Planning migration -  Tips: sequence and “how” for known cases - **Types of issues the report covers and doesn't cover** |[add resources here] |
 | Planning migration -  Tips: sequence and “how” for known cases - **Where to start when you receive the report** |[add resources here] |
 | "I've got the AMA bundle, what do I do with it?" | [add here] |
-| Issues to look out for, differences between WebSphere and Liberty and how to handle them |[add resources here] |
+| Issues to look out for, differences between WebSphere and Liberty and how to handle them | (create post from Monica and Barbara's presentation) |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Transaction management** |[add resources here] |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Managing Deployment Scripts without WAS ND**    |[add resources here] | 
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Deploying Liberty on VM’s (Collectives or HTTP Proxy)**  | [Kevin's lab](https://techzone.ibm.com/collection/64073133d59dc60018783816) (internal) | 
