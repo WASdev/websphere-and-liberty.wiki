@@ -67,7 +67,7 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Step by step for migration  | [add resources here] |
 | Beginner steps on getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers) |[add resources here] |
 | Scanning estate and choosing an application for migration, create migration plan  |[add resources here] |
-| Planning migration  |[What is application modernization? (concepts on ibm.com)](https://www.ibm.com/think/topics/application-modernization); [Java Application Modernization Playbook](https://ibm.github.io/app-mod-journey/tree/index.html) |
+| Planning migration  |[What is application modernization? (concepts on ibm.com)](https://www.ibm.com/think/topics/application-modernization); [Java Application Modernization Playbook](https://ibm.github.io/app-mod-journey/tree/index.html); [Tour of App Mod Playbook (video)](https://www.youtube.com/watch?v=iyLrL-S0UjM) |
 | Planning migration - **Follow migration plan in AMA** (show examples or what it provides) |[add resources here] |
 | Planning migration - **Tips: sequence and “how” for known cases**  |[add resources here] |
 | Planning migration -  Tips: sequence and “how” for known cases - **Migrate and then update Java version** |[add resources here] |
