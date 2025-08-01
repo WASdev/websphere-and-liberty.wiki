@@ -57,6 +57,7 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Operations: How to do high availability (HA) on Liberty | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) |
 | Operations: How to move to Liberty without going to the cloud | |
 | Operations: Can I use Liberty in exactly the same way as tWAS? | |
+| How to automate JAX-RPC source code migration | [20250109 CAB session - Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
 | Technical    | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) (covers deploying on VMs, centralised mgment, admin console, scripting, IBM HTTP Server config, HA support, performance, licences, TA/AMA, cost) |
 | Technical: Scaling, administration, clusters     | [add] |
 | Hint to differences to look for (more below under "step by step migration") | [add resources here]|
