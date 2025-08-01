@@ -54,7 +54,6 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 ## Resources available for migration
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
-| 'example'  | www.ibm.com (website, landing page to content) |
 | Resources available for migration | [WebSphere Migration Knowledge Collection](https://www.ibm.com/support/pages/node/318851) (needs reviewing); [Migrating WebSphere Traditional Versions](https://www.ibm.com/support/pages/websphere-migration-knowledge-collection-migrating-websphere-traditional-versions) (needs reviewing/updating); [Migrating to Liberty](https://www.ibm.com/support/pages/node/318851) (needs reviewing/updating); [Migration info in WebSphere docs](https://www.ibm.com/docs/en/was-liberty/base?topic=migrating-applications-liberty) |
 | Resources available for migration: AMA |[add resources here]|
 | Resources available for migration: Dev Tools |[add resources here]|
@@ -88,7 +87,6 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 ## Other topics (not covered above regardless if there are existing resources)
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
-| 'example'  | www.ibm.com (website, landing page to content) |
 | OSS libraries |[add resources here] | 
 | Open Liberty case studies | [Modernizing Software Architecture with MicroProfile and Open Liberty](https://www.ibm.com/case-studies/blog/modernizing-software-architecture-with-microprofile-and-open-liberty); [Open Liberty in Action - Primeur’s data integration platform](https://openliberty.io/blog/2023/09/20/Primeur.html) | 
 | WebSphere Liberty case studies|[add resources here] Laura will check Claudia's public list| 
