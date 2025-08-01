@@ -7,10 +7,10 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 
 
 ## Liberty Overview
-| Topic |  Resources available (description, link, and type)|
-| --- | --- |
+| Topic |  Resources available (description, link, and type)| Sources to create missing resources |
+| --- | --- | -- |
 | Liberty overview - Architecture  | [Liberty features overview](https://openliberty.io/docs/latest/reference/feature/feature-overview.html); [Liberty periodic table of features](https://ibm.box.com/v/LibertyPeriodicTable); [Liberty server config overview](https://openliberty.io/docs/latest/reference/config/server-configuration-overview.html); [Liberty directories and properties](https://openliberty.io/docs/latest/reference/directory-locations-properties.html); [Liberty architecture](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture);  [Liberty architecture (admin redbook p8-20)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf);  |
-| Liberty and deployment solutions   | [add] |
+| Liberty and deployment solutions   | [add] | Need overview of various platforms and when to choose them. |
 | Liberty and deployment solutions: Open Liberty   | [Open Liberty cloud deployment guides](https://openliberty.io/guides/#cloud_deployment); [Kubernetes guides](https://openliberty.io/guides/#kubernetes) |
 | Liberty and deployment solutions: Liberty on containers   | [Running WebSphere Liberty in a container](https://www.ibm.com/docs/en/was-liberty/base?topic=running-websphere-liberty-in-container) |
 | Liberty and deployment solutions: Liberty on VMs   | [add] |
@@ -42,8 +42,8 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Topic | Resources available (description, link, and type)| Sources of info to create missing resources |
 | --- | --- | --- |
 | Differences between Liberty and WebSphere - Architecture  |  | [Liberty features overview](https://openliberty.io/docs/latest/reference/feature/feature-overview.html); [Liberty periodic table of features](https://ibm.box.com/v/LibertyPeriodicTable); [Liberty server config overview](https://openliberty.io/docs/latest/reference/config/server-configuration-overview.html); [Liberty directories and properties](https://openliberty.io/docs/latest/reference/directory-locations-properties.html); [Liberty architecture](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture);  [Liberty architecture (admin redbook p8-20)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf); [WebSphere architecture](https://www.ibm.com/docs/en/was/9.0.5?topic=websphere-application-server-overview); [WebSphere architecture (admin redbook p3-28)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248056.pdf); [WebSphere architecture (migration redbook p8-17)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248048.pdf) |
-| Differences between Liberty and WebSphere - Operations |  |[Liberty Admin Center](https://openliberty.io/docs/latest/admin-center.html); [WebSphere admin console](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-using-administrative-console); [wsadmin scripting](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-getting-started-wsadmin-scripting);  |
-| Operations: Moving from Admin Console to Liberty admin center, EAseJ, MoRE, etc.  | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal)|
+| Differences between Liberty and WebSphere - Operations |    |
+| Operations: Moving from Admin Console to Liberty admin center, EAseJ, MoRE, etc. |  | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal); [Liberty Admin Center](https://openliberty.io/docs/latest/admin-center.html); [WebSphere admin console](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-using-administrative-console); [wsadmin scripting](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-getting-started-wsadmin-scripting);|
 | Operations: How to do centralised management in Liberty | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) |
 | Operations: How to load-balance across Liberty servers | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) |
 | Operations: How to manage plugin config of dynamic routing in Liberty | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) |
