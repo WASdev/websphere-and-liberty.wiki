@@ -56,6 +56,7 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Operations: How to run older programming models on Liberty | |
 | Operations: How to do high availability (HA) on Liberty | |
 | Operations: How to move to Liberty without going to the cloud | |
+| Operations: Can I use Liberty in exactly the same way as tWAS? | |
 | Technical    | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) (covers deploying on VMs, centralised mgment, admin console, scripting, IBM HTTP Server config, HA support, performance, licences, TA/AMA, cost) |
 | Technical: Scaling, administration, clusters     | [add] |
 | Hint to differences to look for (more below under "step by step migration") | [add resources here]|
