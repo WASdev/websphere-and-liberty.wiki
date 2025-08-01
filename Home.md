@@ -44,6 +44,18 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Differences between Liberty and WebSphere - Architecture  |  | [Liberty features overview](https://openliberty.io/docs/latest/reference/feature/feature-overview.html); [Liberty periodic table of features](https://ibm.box.com/v/LibertyPeriodicTable); [Liberty server config overview](https://openliberty.io/docs/latest/reference/config/server-configuration-overview.html); [Liberty directories and properties](https://openliberty.io/docs/latest/reference/directory-locations-properties.html); [Liberty architecture](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture);  [Liberty architecture (admin redbook p8-20)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf); [WebSphere architecture](https://www.ibm.com/docs/en/was/9.0.5?topic=websphere-application-server-overview); [WebSphere architecture (admin redbook p3-28)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248056.pdf); [WebSphere architecture (migration redbook p8-17)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248048.pdf) |
 | Differences between Liberty and WebSphere - Operations |  |[Liberty Admin Center](https://openliberty.io/docs/latest/admin-center.html); [WebSphere admin console](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-using-administrative-console); [wsadmin scripting](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-getting-started-wsadmin-scripting);  |
 | Operations: Moving from Admin Console to Liberty admin center, EAseJ, MoRE, etc.  | [add resources here]|
+| Operations: How to do centralised management in Liberty | |
+| Operations: How to load-balance across Liberty servers | |
+| Operations: How to manage plugin config of dynamic routing in Liberty | |
+| Operations: Licences and entitlement to run Liberty | |
+| Operations: Messaging engine compatibility between tWAS and Liberty | |
+| Operations: Scripting deployments on Liberty| |
+| Operations: How to do HTTP session persistence on Liberty | |
+| Operations: How to tune Liberty performance | |
+| Operations: Liberty on z/OS | |
+| Operations: How to run older programming models on Liberty | |
+| Operations: How to do high availability (HA) on Liberty | |
+| Operations: How to move to Liberty without going to the cloud | |
 | Technical    | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) (covers deploying on VMs, centralised mgment, admin console, scripting, IBM HTTP Server config, HA support, performance, licences, TA/AMA, cost) |
 | Technical: Scaling, administration, clusters     | [add] |
 | Hint to differences to look for (more below under "step by step migration") | [add resources here]|
