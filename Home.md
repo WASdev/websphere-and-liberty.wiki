@@ -99,6 +99,14 @@ Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node
 | Planning migration: Issues to look out for, differences between WebSphere and Liberty and how to handle them - **Transaction Propagation between Remote EJB’s not supported**   |[add resources here] Laura is writing blog post. Will add when published. | 
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **How to configure Hardware Security Module (HSM) on z/OS on IBM Java on Liberty**    |[add resources here] | 
 | Hands-on demos/labs | [Tech Zone demos, VMs, presentations](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to VMs](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to OCP](https://techzone.ibm.com/collection/liberty-container-deployment-with-cp4apps-on-openshift-pot) (internal) |
+| How to migrate SOAP endpoints using JAX-RPC? | |
+| How to migrate authentication using DatabaseServerLoginModule? | |
+| How to migrate WebSphere SIBus JMS messaging? | |
+| How to migrate hardcoded InitialContext or java:global lookups? | |
+| How to migrate legacy Spring and Hibernate frameworks that don't support Java 17? Are there common pitfalls? | |
+| What are the differences in WAR structure and classloader locations between tWAS and Liberty? | |
+| Does it matter if some apps use javax and others use jakarta? Is it necessary to migrate fully to Jakarta 10? | |
+| 
 
 
 
