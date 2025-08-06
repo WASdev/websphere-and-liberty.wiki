@@ -106,6 +106,7 @@ Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node
 | How to migrate legacy Spring and Hibernate frameworks that don't support Java 17? Are there common pitfalls? | |
 | What are the differences in WAR structure and classloader locations between tWAS and Liberty? | |
 | Does it matter if some apps use javax and others use jakarta? Is it necessary to migrate fully to Jakarta 10? | |
+| How to migrate clusters, in particular session management and failover logic? | |
 | 
 
 
