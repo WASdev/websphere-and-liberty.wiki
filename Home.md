@@ -107,7 +107,17 @@ Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node
 | What are the differences in WAR structure and classloader locations between tWAS and Liberty? | |
 | Does it matter if some apps use javax and others use jakarta? Is it necessary to migrate fully to Jakarta 10? | |
 | How to migrate clusters, in particular session management and failover logic? | |
-| 
+| How to validate integrations after migration? | |
+| How to update deployment pipelines for Liberty? | |
+| How to manage third-party dependencies (JARs) in Liberty? | |
+| How to learn about and get started with Maven builds and Liberty's dev tools? | |
+| How to transition existing dashboards and alerts from WebSphere and other inputs to Liberty's JSON logging, MicroProfile Metrics, and OpenTelemetry? | |
+| How to migrate certificates from WebSphere to Liberty's TLS setups for keyStore and SSL? | |
+| How to transition WARs/EARs to Liberty? | |
+| How to configure AD, LDAP, SPNEGO, SAML, OIDC on Liberty? | |
+| Any compatibility issues to watch for moving from Java 8 (Oracle or IBM) to Java 17 (OpenJDK distributions)? | |
+| How to optimize routing setup for HTTP routing (eg F5, NGINX, Apache mod_rewrite)? | |
+| How to design continuous integration builds with Liberty's Maven plugin? | |
 
 
 
