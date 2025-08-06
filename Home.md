@@ -82,7 +82,8 @@ Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node
 ## Step by step migration
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
-| Step by step for migration  | [add resources here] |
+| Step by step for migration  | [Getting started with application modernization](https://developer.ibm.com/learningpaths/get-started-application-modernization/); [Modernizing applications to use WebSphere Liberty
+](https://developer.ibm.com/learningpaths/app-mod-liberty/) (needs updating to not focus on only WHE) |
 | Beginner steps on getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers) |[add resources here] |
 | Scanning estate and choosing an application for migration, create migration plan  |[add resources here] |
 | Planning migration  |[What is application modernization? (concepts on ibm.com)](https://www.ibm.com/think/topics/application-modernization); [Java Application Modernization Playbook](https://ibm.github.io/app-mod-journey/tree/index.html); [Tour of App Mod Playbook (video)](https://www.youtube.com/watch?v=iyLrL-S0UjM) |
