@@ -12,11 +12,11 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Liberty overview - Architecture  | [Liberty features overview](https://openliberty.io/docs/latest/reference/feature/feature-overview.html); [Liberty periodic table of features](https://ibm.box.com/v/LibertyPeriodicTable); [Liberty server config overview](https://openliberty.io/docs/latest/reference/config/server-configuration-overview.html); [Liberty directories and properties](https://openliberty.io/docs/latest/reference/directory-locations-properties.html); [Liberty architecture](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture);  [Liberty architecture (admin redbook p8-20)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf);  |
 | Liberty and deployment solutions   | [add] | Need overview of various platforms and when to choose them. |
 | Liberty and deployment solutions: Open Liberty   | [Open Liberty cloud deployment guides](https://openliberty.io/guides/#cloud_deployment); [Kubernetes guides](https://openliberty.io/guides/#kubernetes) |
-| Liberty and deployment solutions: Liberty on containers   | [Running WebSphere Liberty in a container](https://www.ibm.com/docs/en/was-liberty/base?topic=running-websphere-liberty-in-container) |
+| Liberty and deployment solutions: Liberty on containers   | [Best Practices running WebSphere Liberty in containers in production](https://community.ibm.com/community/user/viewdocument/best-practices-running-websphere-li?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments); [Running WebSphere Liberty in a container](https://www.ibm.com/docs/en/was-liberty/base?topic=running-websphere-liberty-in-container) |
 | Liberty and deployment solutions: Liberty on VMs   | [add] |
-| Liberty and deployment solutions: EaseJ   | [add] |
+| Liberty and deployment solutions: EaseJ   |  [EASeJ update and demo](https://community.ibm.com/community/user/viewdocument/wasliberty-cab-spontaneous-ease?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
 | Liberty and deployment solutions: MoRE   | [add] |
-| Liberty and deployment solutions: EAR   | [add] |
+| Liberty and deployment solutions: EAR   | [Enterprise Application Runtimes - announcement and demo!](https://community.ibm.com/community/user/viewdocument/enterprise-application-runtimes-a?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments); [EAR and AMA: Cost-effective options for your Java strategy](https://community.ibm.com/community/user/viewdocument/ear-and-ama-cost-effective-options?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
 | Economics of Liberty   |  | Being worked on by Mac and Seongwook |
 | Why Liberty | [6 Reasons for WebSphere Liberty (IBM Developer)](https://developer.ibm.com/articles/6-reasons-why-open-liberty-is-an-ideal-choice-for-developing-and-deploying-microservices/); [Why cloud-native developers love Liberty (IBM Developer)](https://developer.ibm.com/articles/why-cloud-native-java-developers-love-liberty/) |
 | Why Liberty - operations | [Effortless updates require a zero-migration policy (Foojay.io)](https://foojay.io/today/effortless-updates-zero-migration/); [Zero migration](https://openliberty.io/docs/latest/zero-migration-architecture.html) |
@@ -73,7 +73,7 @@ Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
 | Resources available for migration | [WebSphere Migration Knowledge Collection](https://www.ibm.com/support/pages/node/318851) (needs reviewing); [Migrating WebSphere Traditional Versions](https://www.ibm.com/support/pages/websphere-migration-knowledge-collection-migrating-websphere-traditional-versions) (needs reviewing/updating); [Migrating to Liberty](https://www.ibm.com/support/pages/node/318851) (needs reviewing/updating); [Migration info in WebSphere docs](https://www.ibm.com/docs/en/was-liberty/base?topic=migrating-applications-liberty) |
-| Resources available for migration: AMA |[add resources here]|
+| Resources available for migration: AMA | [AMA update and demo (Application Modernization Accelerator)](https://community.ibm.com/community/user/viewdocument/ama-update-and-demo-application-mo?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments)|
 | Resources available for migration: Dev Tools |[add resources here]|
 | Resources available for migration: WCA4J |[add resources here]|
 | Client Engineering for first app and complex apps  |[add resources here]|
@@ -100,7 +100,7 @@ Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node
 | Planning migration: Issues to look out for, differences between WebSphere and Liberty and how to handle them - **Transaction Propagation between Remote EJB’s not supported**   |[add resources here] Laura is writing blog post. Will add when published. | 
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **How to configure Hardware Security Module (HSM) on z/OS on IBM Java on Liberty**    |[add resources here] | 
 | Hands-on demos/labs | [Tech Zone demos, VMs, presentations](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to VMs](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to OCP](https://techzone.ibm.com/collection/liberty-container-deployment-with-cp4apps-on-openshift-pot) (internal) |
-| How to migrate SOAP endpoints using JAX-RPC? | |
+| How to migrate SOAP endpoints using JAX-RPC? | [Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
 | How to migrate authentication using DatabaseServerLoginModule? | |
 | How to migrate WebSphere SIBus JMS messaging? | |
 | How to migrate hardcoded InitialContext or java:global lookups? | |
