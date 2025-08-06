@@ -17,7 +17,7 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 | Liberty and deployment solutions: EaseJ   | [add] |
 | Liberty and deployment solutions: MoRE   | [add] |
 | Liberty and deployment solutions: EAR   | [add] |
-| Economics of Liberty   | Being worked on by Mac and Seongwook |
+| Economics of Liberty   |  | Being worked on by Mac and Seongwook |
 | Why Liberty | [6 Reasons for WebSphere Liberty (IBM Developer)](https://developer.ibm.com/articles/6-reasons-why-open-liberty-is-an-ideal-choice-for-developing-and-deploying-microservices/); [Why cloud-native developers love Liberty (IBM Developer)](https://developer.ibm.com/articles/why-cloud-native-java-developers-love-liberty/) |
 | Why Liberty - operations | [Effortless updates require a zero-migration policy (Foojay.io)](https://foojay.io/today/effortless-updates-zero-migration/); [Zero migration](https://openliberty.io/docs/latest/zero-migration-architecture.html) |
 | Why Liberty - performance | [Five Java Developer Must-Haves for Ultra-Fast Startup Solutions (DZone.com)](https://dzone.com/articles/five-java-developer-must-haves-for-ultra-fast-star); [Java Virtual Threads: A Case Study (InfoQ.com)](https://www.infoq.com/articles/java-virtual-threads-a-case-study/); Grace's performance article based on Vijay's TechXchange talk (in progress with Laura) |
