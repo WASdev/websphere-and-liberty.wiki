@@ -39,7 +39,7 @@ _If you are aware of any resources that aren't listed, please add them, even if 
 
 ## Differences between Liberty and WebSphere
 
-(LC: Ultimately, I think this would be more useful to be framed in terms of goals, as "I do it this way on WebSphere; I do it this way on Liberty", rather than highlighting the differences.)
+(LC: Ultimately, I think this would be more useful to be framed in terms of goals, as "I do it this way on WebSphere; how should I do it on Liberty?", rather than highlighting the differences.)
 | Topic | Resources available (description, link, and type)| Sources of info to create missing resources |
 | --- | --- | --- |
 | Differences between Liberty and WebSphere - Architecture  |  | [Liberty features overview](https://openliberty.io/docs/latest/reference/feature/feature-overview.html); [Liberty periodic table of features](https://ibm.box.com/v/LibertyPeriodicTable); [Liberty server config overview](https://openliberty.io/docs/latest/reference/config/server-configuration-overview.html); [Liberty directories and properties](https://openliberty.io/docs/latest/reference/directory-locations-properties.html); [Liberty architecture](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture);  [Liberty architecture (admin redbook p8-20)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf); [WebSphere architecture](https://www.ibm.com/docs/en/was/9.0.5?topic=websphere-application-server-overview); [WebSphere architecture (admin redbook p3-28)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248056.pdf); [WebSphere architecture (migration redbook p8-17)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248048.pdf) |
