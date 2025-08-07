@@ -2,10 +2,14 @@
 
 ***
 
+From https://ibm-cloud.slack.com/archives/C30NGTBFS/p1753978393359689 (internal)
+
 Liberty does not support looking up EJBs remotely using the `java:global` name.  Instead, remote lookups must use the corbaname, so the lookup string must look like this: ```corbaname::test.ibm.com:2809#ejb/global/ExampleApp/ExampleModule/ExampleHomeBean!com.ibm.example.ExampleEJBHome corbaname:rir:#ejb/global/ExampleApp/ExampleModule/ExampleHomeBean!com.ibm.example.ExampleEJBHome```. `providerUrl` needs to be of the format `corbaname::<hostname>:<hostport>`. Then, to convert from the `java:global` name to the corbaname, you replace `java:` with `ejb/`. Depending on your interface, if it only contains a single "." character, then you will also need to escape the ".". More details and examples of using the corbanmae, including escaping may be found here: [Using enterprise JavaBeans with remote interfaces on Liberty](https://www.ibm.com/docs/en/was-liberty/core?topic=liberty-using-enterprise-javabeans-remote-interfaces)
 
 
 ***
+
+From https://ibm-cloud.slack.com/archives/C30NGTBFS/p1753257291151479 (internal)
 
 A liberty server hosting an EJB only makes that EJB available to remote processes via the CORBA name service with a name like:
 `corbaname::localhost:2809#ejb/global/ProjectEJBEAR-0.0.1-SNAPSHOT/ProjectEJB/ExampleEJB!com.client.example.IExampleEJB`
