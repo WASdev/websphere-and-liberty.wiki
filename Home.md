@@ -102,6 +102,7 @@ Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node
 | Hands-on demos/labs | [Tech Zone demos, VMs, presentations](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to VMs](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to OCP](https://techzone.ibm.com/collection/liberty-container-deployment-with-cp4apps-on-openshift-pot) (internal) |
 | How to migrate SOAP endpoints using JAX-RPC? | [Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
 | How to migrate authentication using DatabaseServerLoginModule? | |
+| How to validate migrated Filenet connections? | |
 | How to migrate WebSphere SIBus JMS messaging? | |
 | How to migrate hardcoded InitialContext or java:global lookups? | |
 | How to migrate legacy Spring and Hibernate frameworks that don't support Java 17? Are there common pitfalls? | |
