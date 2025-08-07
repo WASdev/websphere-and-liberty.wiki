@@ -104,7 +104,7 @@ Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node
 | How to migrate authentication using DatabaseServerLoginModule? | |
 | How to validate migrated Filenet connections? | |
 | How to migrate WebSphere SIBus JMS messaging? | |
-| How to migrate hardcoded `InitialContext` or `java:global` lookups? |  |
+| How to migrate hardcoded `InitialContext` or `java:global` lookups? | See [[InitialContext and java:global lookups]] |
 | How to migrate legacy Spring and Hibernate frameworks that don't support Java 17? Are there common pitfalls? | |
 | What are the differences in WAR structure and classloader locations between tWAS and Liberty? | |
 | Does it matter if some apps use javax and others use jakarta? Is it necessary to migrate fully to Jakarta 10? | |
