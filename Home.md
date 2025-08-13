@@ -1,4 +1,4 @@
-# Welcome to the Liberty Migration wiki!# 
+# Welcome to the Liberty Migration wiki! #
 
 
 # Request
