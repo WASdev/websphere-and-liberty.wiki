@@ -5,6 +5,7 @@
 Each link is labelled to indicate its format:
 
 * _OL docs_: [Open Liberty docs](https://openliberty.io/docs)
+* _OL guides_: [Open Liberty developer guides](https://openliberty.io/guides)
 * _WL docs_: WebSphere Liberty docs
 * IBM Redbooks
   * _RB Liberty admin_: [IBM WebSphere Application Server V8.5 Administration and Configuration Guide for Liberty Profile](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf)
@@ -21,11 +22,26 @@ Each link is labelled to indicate its format:
 
 * [6 Reasons for WebSphere Liberty](https://developer.ibm.com/articles/6-reasons-why-open-liberty-is-an-ideal-choice-for-developing-and-deploying-microservices/) (IBM Developer)
 * [Why cloud-native developers love Liberty](https://developer.ibm.com/articles/why-cloud-native-java-developers-love-liberty/) (IBM Developer)
-* [Effortless updates require a zero-migration policy](https://foojay.io/today/effortless-updates-zero-migration/) (article)
-* [Zero migration](https://openliberty.io/docs/latest/zero-migration-architecture.html) (OL docs)
-* [Five Java Developer Must-Haves for Ultra-Fast Startup Solutions](https://dzone.com/articles/five-java-developer-must-haves-for-ultra-fast-star) (article)
-* [Java Virtual Threads: A Case Study](https://www.infoq.com/articles/java-virtual-threads-a-case-study/) (article)
-* Grace's performance article based on Vijay's TechXchange talk (wip - see Laura)
+* Operations:
+  * [Effortless updates require a zero-migration policy](https://foojay.io/today/effortless-updates-zero-migration/) (article)
+  * [Zero migration](https://openliberty.io/docs/latest/zero-migration-architecture.html) (OL docs)
+  * Grace's performance article based on Vijay's TechXchange talk (wip - see Laura)
+* Developers:
+  * [Five Java Developer Must-Haves for Ultra-Fast Startup Solutions](https://dzone.com/articles/five-java-developer-must-haves-for-ultra-fast-star) (article)
+  * [Java Virtual Threads: A Case Study](https://www.infoq.com/articles/java-virtual-threads-a-case-study/) (article)
+  * [Dev mode](https://openliberty.io/docs/latest/development-mode.html) (OL docs)
+  * [Dev mode](https://youtu.be/QDLEr0mTwxM?si=hMhzBI6fIzi_Z751) (video)
+  * [Easily enhance your modernized Java EE applications with Liberty and dev mode](https://youtu.be/XBW7RUdwb-0?si=EqCs8DYz-a1D7kdM) (video)
+  * [Liberty Tools in Visual Studio Code](https://foojay.io/today/effective-cloud-native-development-open-liberty-vs-code/) (article)
+  * [Developer Deep Dive of Liberty Tools for Visual Studio Code](https://youtu.be/TOfQi-C8AEU?si=BPCi9OG3Ip6hDQPS) (video; we also have several short snippets)
+  * [Liberty Tools in Eclipse IDE (Foojay.io)](https://foojay.io/today/effective-cloud-native-development-eclipse-ide-open-liberty/) (article)
+  * [Liberty Tools in IntelliJ IDE (Foojay.io)](https://foojay.io/today/effective-cloud-native-java-app-development-with-open-liberty-in-intellij-idea/) (article)
+  * [Developer Deep Dive of Liberty Tools for IntelliJ IDEA](https://youtu.be/O-dN3yHSPdQ?si=3vB7YTgNlmlpDu2f) (video)
+  * [Liberty developer guides](https://openliberty.io/guides/) (OL guides)
+
+## Liberty overview
+
+* [WebSphere Liberty built on Open Liberty](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) (WL docs)
 
 ## Liberty architecture
 
@@ -34,6 +50,14 @@ Each link is labelled to indicate its format:
 * [Liberty directories and properties](https://openliberty.io/docs/latest/reference/directory-locations-properties.html) (OL docs)
 * [Liberty architecture overview](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture) (WL docs)
 * [Liberty architecture overview, p8-20](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf) (RB Liberty admin)
+
+## Liberty operations
+
+Deployment options:
+
+* Liberty on VMs
+* Liberty in containers
+  * [Best practices running Liberty in containers (Kevin G talk)](https://ibm.box.com/s/s95184uv9uym2wdunz699ajsof2xh8vr) (internal)
 
 ## Liberty application support
 
