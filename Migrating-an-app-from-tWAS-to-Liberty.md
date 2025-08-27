@@ -19,6 +19,7 @@ Each link is labelled to indicate its format:
 # Liberty overview
 
 * [WebSphere Liberty built on Open Liberty](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) (WL docs)
+* Economics of Liberty (wip; see Mac and Seongwook)
 
 ## Why Liberty
 
