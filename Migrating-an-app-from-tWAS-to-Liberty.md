@@ -5,6 +5,8 @@
 
 ## Architecture
 
+* [How Liberty capabilities (programming models and services) are modular](https://openliberty.io/docs/latest/reference/feature/feature-overview.html)
+
 # Overview of differences between Liberty and WebSphere
 
 ## Architectural differences overview
