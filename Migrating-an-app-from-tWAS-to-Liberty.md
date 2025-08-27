@@ -10,7 +10,8 @@ Each link is labelled to indicate the information format:
   * _RB Liberty admin_: [IBM WebSphere Application Server V8.5 Administration and Configuration Guide for Liberty Profile](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf)
 * _IBM Developer_: article or tutorial on developer.ibm.com
 * _slides_: various presentation slides
-* _video_: various videos
+* _video_: video on YouTube or IBM site
+* _article_: article on non-IBM website
 * _internal_: currently IBM-internal only
 
 # Liberty overview
@@ -18,6 +19,9 @@ Each link is labelled to indicate the information format:
 ## Why Liberty
 
 * [6 Reasons for WebSphere Liberty](https://developer.ibm.com/articles/6-reasons-why-open-liberty-is-an-ideal-choice-for-developing-and-deploying-microservices/) (IBM Developer)
+* [Why cloud-native developers love Liberty](https://developer.ibm.com/articles/why-cloud-native-java-developers-love-liberty/) (IBM Developer)
+* [Effortless updates require a zero-migration policy](https://foojay.io/today/effortless-updates-zero-migration/) (article)
+* [Zero migration](https://openliberty.io/docs/latest/zero-migration-architecture.html) (OL docs)
 
 ## Liberty architecture
 
