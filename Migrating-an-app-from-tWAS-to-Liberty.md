@@ -86,7 +86,7 @@ Deployment options:
 
 ## Architectural differences overview
 
-* Article/video needed? From sources:
+* Article/video needed? Based on sources:
   * [Liberty architecture](#liberty-architecture)
   * [Liberty operations](#liberty-operations)
   * [Liberty applications support](#liberty-application-support)
@@ -96,21 +96,25 @@ Deployment options:
 
 ## Operational differences overview
 
-* Administrative interfaces (admin console, wsadmin scripting) 
-* VM vs container deployment
-* Scaling
-* Failover
-* Centralized management
-* etc?
+* Article/video needed. Cover the following topics at a high level:
+  * Administrative interfaces (admin console, wsadmin scripting) 
+  * VM vs container deployment
+  * Scaling
+  * Failover
+  * Centralized management
+  * etc? (see for list of topics [Liberty "demystified"](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal))
+
+(Provide links out to detailed instructions in later sections.)
 
 ## Application architecture differences overview
 
-Potential differences to look out for:
+* Article/video needed. Cover the following topics at a high level:
+  * Java SE versions
+  * Java EE / Jakarta EE versions
+  * Remote transaction propagation between remote EJBs
+  * ? Other things likely to be flagged by binary scanner?
 
-* Java SE versions
-* Java EE / Jakarta EE versions
-* Remote transaction propagation between remote EJBs
-* ? Other things likely to be flagged by binary scanner?
+(Provide links out to detailed instructions in later sections.)
 
 # Getting to know Liberty
 
@@ -154,5 +158,6 @@ What to do when, suggested sequence of steps
 
 Suggested article/video ideas:
 * I can do x on tWAS, how do I do x on Liberty?
-* 
+* Liberty operations for a tWAS operator
+* Code changes probably not needed...but if they are...
  
