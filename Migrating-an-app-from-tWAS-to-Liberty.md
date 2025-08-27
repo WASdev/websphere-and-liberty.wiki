@@ -122,7 +122,10 @@ While tWAS applications are largely compatible with running on Liberty, Liberty 
 
 * Build a new app
   * [Getting started with Open Liberty](https://openliberty.io/guides/getting-started.html) (OL guide)
-  * Creating  (selected guides; Database related guide, Transaction etc. - bootcamp level, helloworld app.)
+  * [Creating RESTful web service](https://openliberty.io/guides/rest-intro.html)
+  * [Securing a web application](https://openliberty.io/guides/security-intro.html)
+
+ (selected guides; Database related guide, Transaction etc. - bootcamp level, helloworld app.)
 * Resources list (eg openliberty.io/guides)
 
 # Planning a migration
