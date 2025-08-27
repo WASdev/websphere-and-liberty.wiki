@@ -53,6 +53,8 @@ Each link is labelled to indicate its format:
 
 ## Liberty operations
 
+* [Liberty "demystified"](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal)
+
 Deployment options:
 
 * Deploying Liberty servers on traditional VMs:
@@ -83,6 +85,14 @@ Deployment options:
 # Overview of differences between Liberty and WebSphere
 
 ## Architectural differences overview
+
+* Article/video needed? From sources:
+  * [Liberty architecture](#liberty-architecture)
+  * [Liberty operations](#liberty-operations)
+  * [Liberty applications support](#liberty-application-support)
+  * [WebSphere architecture](https://www.ibm.com/docs/en/was/9.0.5?topic=websphere-application-server-overview)
+  * [WebSphere architecture (admin redbook p3-28)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248056.pdf)
+  * [WebSphere architecture (migration redbook p8-17)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248048.pdf)
 
 ## Operational differences overview
 
@@ -139,5 +149,10 @@ What to do when, suggested sequence of steps
 * Transaction management
 * Managing Deployment Scripts without WAS ND 
 * Deploying Liberty on VM’s (Collectives or HTTP Proxy) 
-* Remote transaction propagation between Remote EJB’s not supported 
+* Remote transaction propagation between Remote EJB’s not supported
+
+
+Suggested article/video ideas:
+* I can do x on tWAS, how do I do x on Liberty?
+* 
  
