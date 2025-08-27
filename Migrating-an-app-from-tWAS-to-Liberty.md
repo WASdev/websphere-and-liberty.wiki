@@ -27,13 +27,22 @@ Each link is labelled to indicate the information format:
 * [Liberty architecture overview](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture) (WL docs)
 * [Liberty architecture overview, p8-20](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf) (RB Liberty admin)
 
-## Liberty applications
+## Liberty application support
 
 * [WebSphere Liberty and Open Liberty table of features](https://ibm.ent.box.com/file/257278582790?v=LibertyPeriodicTable) (slides)
 * [MicroProfile](https://openliberty.io/docs/latest/microprofile.html) (OL docs)
+  * [MicroProfile version support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-microprofile-programming-model-support) (WL docs)
 * [Jakarta EE and Java SE](https://openliberty.io/docs/latest/jakarta-ee.html) (OL docs)
   * [Java SE support](https://openliberty.io/docs/latest/java-se.html) (OL docs)
-* [Liberty Tools for IDEs](https://openliberty.io/docs/latest/develop-liberty-tools.html)
+  * [Jakarta EE 10 support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-jakarta-ee-10-programming-model-support) (WL docs)
+  * [Jakarta EE 9.1 support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-jakarta-ee-91-programming-model-support) (WL docs)
+  * [Jakarta EE 8 and Java EE 8 support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-jakarta-java-ee-8-in-liberty) (WL docs)
+  * [Java EE 7 support](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-java-ee-7-programming-model-support) (WL docs)
+  * [Java EE 6 support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-java-ee-6-programming-model-support) (WL docs)
+  * [Spring Boot support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-spring-boot-programming-model-support) (WL docs)
+* [Liberty externals support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-liberty-externals-support) (WL docs)
+
+* [Liberty Tools for IDEs](https://openliberty.io/docs/latest/develop-liberty-tools.html) (OL docs)
 
 # Overview of differences between Liberty and WebSphere
 
