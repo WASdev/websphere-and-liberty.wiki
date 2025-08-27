@@ -1,13 +1,28 @@
 (This page duplicates the content on the [[Home]] page while I'm reorganising the information.)
 
+Sources:
+
+* OL docs: [Open Liberty docs](https://openliberty.io/docs)
+* WL docs: WebSphere Liberty docs
+* IBM Redbooks
+** RB Liberty admin: [IBM WebSphere Application Server V8.5 Administration and Configuration Guide for Liberty Profile](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf)
+* Slides: various presentation slides
+* Video: various videos
 
 # Liberty overview
 
 ## Architecture
 
-* [How Liberty capabilities (programming models and services) are modular](https://openliberty.io/docs/latest/reference/feature/feature-overview.html)
+* [Liberty capabilities (programming models and services) are organized into modular features](https://openliberty.io/docs/latest/reference/feature/feature-overview.html) (OL docs)
+* [WebSphere Liberty and Open Liberty table of features](https://ibm.ent.box.com/file/257278582790?v=LibertyPeriodicTable) (slides)
+* [Liberty server configuration overview](https://openliberty.io/docs/latest/reference/config/server-configuration-overview.html) (OL docs)
+* [Liberty directories and properties](https://openliberty.io/docs/latest/reference/directory-locations-properties.html) (OL docs)
+* [Liberty architecture overview](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture) (WL docs)
+* [Liberty architecture overview, p8-20](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf) (RB Liberty admin)
 
 # Overview of differences between Liberty and WebSphere
+
+
 
 ## Architectural differences overview
 
