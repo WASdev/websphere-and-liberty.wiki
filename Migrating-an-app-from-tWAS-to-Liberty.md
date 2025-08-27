@@ -1,28 +1,41 @@
 (This page duplicates the content on the [[Home]] page while I'm reorganising the information.)
 
-Sources:
+# Sources
 
-* OL docs: [Open Liberty docs](https://openliberty.io/docs)
-* WL docs: WebSphere Liberty docs
+Each link is labelled to indicate the information format:
+
+* _OL docs_: [Open Liberty docs](https://openliberty.io/docs)
+* _WL docs_: WebSphere Liberty docs
 * IBM Redbooks
-** RB Liberty admin: [IBM WebSphere Application Server V8.5 Administration and Configuration Guide for Liberty Profile](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf)
-* Slides: various presentation slides
-* Video: various videos
+  * _RB Liberty admin_: [IBM WebSphere Application Server V8.5 Administration and Configuration Guide for Liberty Profile](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf)
+* _IBM Developer_: article or tutorial on developer.ibm.com
+* _slides_: various presentation slides
+* _video_: various videos
+* _internal_: currently IBM-internal only
 
 # Liberty overview
 
-## Architecture
+## Why Liberty
+
+* [6 Reasons for WebSphere Liberty](https://developer.ibm.com/articles/6-reasons-why-open-liberty-is-an-ideal-choice-for-developing-and-deploying-microservices/) (IBM Developer)
+
+## Liberty architecture
 
 * [Liberty capabilities (programming models and services) are organized into modular features](https://openliberty.io/docs/latest/reference/feature/feature-overview.html) (OL docs)
-* [WebSphere Liberty and Open Liberty table of features](https://ibm.ent.box.com/file/257278582790?v=LibertyPeriodicTable) (slides)
 * [Liberty server configuration overview](https://openliberty.io/docs/latest/reference/config/server-configuration-overview.html) (OL docs)
 * [Liberty directories and properties](https://openliberty.io/docs/latest/reference/directory-locations-properties.html) (OL docs)
 * [Liberty architecture overview](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture) (WL docs)
 * [Liberty architecture overview, p8-20](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf) (RB Liberty admin)
 
+## Liberty applications
+
+* [WebSphere Liberty and Open Liberty table of features](https://ibm.ent.box.com/file/257278582790?v=LibertyPeriodicTable) (slides)
+* [MicroProfile](https://openliberty.io/docs/latest/microprofile.html) (OL docs)
+* [Jakarta EE and Java SE](https://openliberty.io/docs/latest/jakarta-ee.html) (OL docs)
+  * [Java SE support](https://openliberty.io/docs/latest/java-se.html) (OL docs)
+* [Liberty Tools for IDEs](https://openliberty.io/docs/latest/develop-liberty-tools.html)
+
 # Overview of differences between Liberty and WebSphere
-
-
 
 ## Architectural differences overview
 
