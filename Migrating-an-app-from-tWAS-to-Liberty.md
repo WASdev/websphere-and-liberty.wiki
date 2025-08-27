@@ -18,6 +18,8 @@ Each link is labelled to indicate its format:
 
 # Liberty overview
 
+* [WebSphere Liberty built on Open Liberty](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) (WL docs)
+
 ## Why Liberty
 
 * [6 Reasons for WebSphere Liberty](https://developer.ibm.com/articles/6-reasons-why-open-liberty-is-an-ideal-choice-for-developing-and-deploying-microservices/) (IBM Developer)
@@ -39,9 +41,6 @@ Each link is labelled to indicate its format:
   * [Developer Deep Dive of Liberty Tools for IntelliJ IDEA](https://youtu.be/O-dN3yHSPdQ?si=3vB7YTgNlmlpDu2f) (video)
   * [Liberty developer guides](https://openliberty.io/guides/) (OL guides)
 
-## Liberty overview
-
-* [WebSphere Liberty built on Open Liberty](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) (WL docs)
 
 ## Liberty architecture
 
