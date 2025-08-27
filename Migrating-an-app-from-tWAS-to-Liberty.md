@@ -55,9 +55,10 @@ Each link is labelled to indicate its format:
 
 Deployment options:
 
-* Liberty on VMs
-* Liberty in containers
-  * [Best practices running Liberty in containers (Kevin G talk)](https://ibm.box.com/s/s95184uv9uym2wdunz699ajsof2xh8vr) (internal)
+* Deploying Liberty servers on traditional VMs:
+  * Deploying Liberty servers in a tWAS environment with MoRE
+* Deploying Liberty servers in containers
+
 
 ## Liberty application support
 
@@ -115,7 +116,15 @@ Potential differences to look out for:
 
 What to do when, suggested sequence of steps
 
-* Getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers) 
+* Getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers)
+* Liberty on VMs
+  * KevinP's labs (internal)
+* Liberty in containers
+  * [Best practices running Liberty in containers (Kevin G talk)](https://ibm.box.com/s/s95184uv9uym2wdunz699ajsof2xh8vr) (internal)
+  * KevinP's labs (internal)
+  * [cloud deployment guides](https://openliberty.io/guides/#cloud_deployment) (OL guides)
+  * [Kubernetes guides](https://openliberty.io/guides/#kubernetes) (OL guides)
+  * [Running WebSphere Liberty in a container](https://www.ibm.com/docs/en/was-liberty/base?topic=running-websphere-liberty-in-container) (WL docs)
 
 # Step-by-step migration of applications
 
