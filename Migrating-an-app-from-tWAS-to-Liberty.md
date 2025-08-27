@@ -118,8 +118,11 @@ Deployment options:
 
 # Getting to know Liberty
 
-* Values/benefits of using Liberty.
-* Build a new app. (selected guides; Database related guide, Transaction etc. - bootcamp level, helloworld app.)
+While tWAS applications are largely compatible with running on Liberty, Liberty is not identical to tWAS. Before you start to migrate a tWAS application to run on Liberty, it is worth becoming familiar with writing and running apps on Liberty. WebSphere Liberty is built on Open Liberty; apart from [a small number of additional capabilities in WebSphere Liberty](https://www.ibm.com/docs/en/was-liberty/nd?topic=liberty-overview), the WebSphere Liberty and Open Liberty runtimes are the same.
+
+* Build a new app
+  * [Getting started with Open Liberty](https://openliberty.io/guides/getting-started.html) (OL guide)
+  * Creating  (selected guides; Database related guide, Transaction etc. - bootcamp level, helloworld app.)
 * Resources list (eg openliberty.io/guides)
 
 # Planning a migration
