@@ -1,8 +1,8 @@
 (This page duplicates the content on the [[Home]] page while I'm reorganising the information.)
 
-# Sources
+# Source formats
 
-Each link is labelled to indicate the information format:
+Each link is labelled to indicate its format:
 
 * _OL docs_: [Open Liberty docs](https://openliberty.io/docs)
 * _WL docs_: WebSphere Liberty docs
