@@ -110,13 +110,17 @@ While tWAS applications are largely compatible with running on Liberty, Liberty 
 
 * Build a new app
   * [Getting started with Open Liberty](https://openliberty.io/guides/getting-started.html) (OL guide)
-  * [Creating RESTful web service](https://openliberty.io/guides/rest-intro.html)
-  * [Securing a web application](https://openliberty.io/guides/security-intro.html)
+  * [Generate a start project](https://openliberty.io/start/) (OL tools)
+  * [Building applications with Maven and Gradle](https://openliberty.io/guides/#build)
+  * [Creating RESTful web service](https://openliberty.io/guides/rest-intro.html) (OL guide)
+* Learning more about writing and deploying applications on Liberty
+  * [Securing applications](https://openliberty.io/guides/#security) (OL guide)
+  * [Accessing data from Liberty applications](https://openliberty.io/guides/#persistence) (OL guide)
+  * [Test tools](https://openliberty.io/guides/#test) (OL guide)
+  * [Containerizing applications on Liberty](https://openliberty.io/guides/#containerize) (OL guide)
+  * [How to package your cloud-native Java application for rapid startup](https://openliberty.io/blog/2023/06/29/rapid-startup-instanton.html) (OL blog)
 
-* How to learn about and get started with Maven builds and Liberty's dev tools?
-
- (selected guides; Database related guide, Transaction etc. - bootcamp level, helloworld app.)
-* Resources list (eg openliberty.io/guides)
+See [Other resources](#other-resources) for more help.
 
 # Planning a migration
 
@@ -216,7 +220,9 @@ What to do when, suggested sequence of steps
 | How to configure AD, LDAP, SPNEGO, SAML, OIDC on Liberty? | |
 | Any compatibility issues to watch for moving from Java 8 (Oracle or IBM) to Java 17 (OpenJDK distributions)? | |
 | How to automate JAX-RPC source code migration | [20250109 CAB session - Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
+| How to run Spring Boot apps on Liberty | [How to Containerize Your Spring Boot Application for Rapid Startup (DZone.com)](https://dzone.com/articles/containerize-spring-boot-app-for-rapid-startup); [Running a Spring Boot 3.x application WAR file on Liberty](https://openliberty.io/blog/2024/05/01/spring-boot-3.html); [all Spring Boot blog posts on openliberty.io](https://openliberty.io/blog/?search=spring); missing: "a complete demo/guide that connects our three flagship enterprise products (WebSphere, DB2, MQ) with a spring boot application using Liberty InstantOn to scale to zero on OpenShift and then also show how Semeru cloud compiler can be enabled with Liberty operators to reduce rampup time even more efficiently."; [Spring Boot performance](https://ibm-cloud.slack.com/archives/C30NGTBFS/p1753465423611499) (internal) |
 
+# Other resources
 
 # Suggested article/video ideas
 * I can do x on tWAS, how do I do x on Liberty?
@@ -229,6 +235,8 @@ Each link is labelled to indicate its format:
 
 * _OL docs_: [Open Liberty docs](https://openliberty.io/docs)
 * _OL guides_: [Open Liberty developer guides](https://openliberty.io/guides)
+* _OL tools_: [Open Liberty starter](https://openliberty.io/start/) and [Liberty Tools for IDEs](https://openliberty.io/docs/latest/develop-liberty-tools.html)
+* _OL blog_: [Open Liberty blog](https://openliberty.io/blog)
 * _WL docs_: WebSphere Liberty docs
 * IBM Redbooks
   * _RB Liberty admin_: [IBM WebSphere Application Server V8.5 Administration and Configuration Guide for Liberty Profile](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf)
