@@ -21,6 +21,7 @@ Each link is labelled to indicate its format:
 * [WebSphere Liberty built on Open Liberty](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) (WL docs)
 * Economics of Liberty (wip; see Mac and Seongwook)
 * Maybe needs an intro to Liberty from a tWAS perspective? (based on the articles below and knowledge of what a tWAS admin knows already)
+* Need overview of various target platforms for apps (eg MoRE, EASeJ, etc) and when to choose them.
 
 ## Why Liberty
 
