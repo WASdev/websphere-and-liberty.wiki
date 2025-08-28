@@ -1,21 +1,5 @@
 (This page duplicates the content on the [[Home]] page while I'm reorganising the information.)
 
-# Source formats
-
-Each link is labelled to indicate its format:
-
-* _OL docs_: [Open Liberty docs](https://openliberty.io/docs)
-* _OL guides_: [Open Liberty developer guides](https://openliberty.io/guides)
-* _WL docs_: WebSphere Liberty docs
-* IBM Redbooks
-  * _RB Liberty admin_: [IBM WebSphere Application Server V8.5 Administration and Configuration Guide for Liberty Profile](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf)
-* _IBM Developer_: article or tutorial on developer.ibm.com
-* _slides_: various presentation slides
-* _video_: video on YouTube or IBM site
-* _article_: article on non-IBM website
-* _internal_: currently IBM-internal only
-* _wip_: work in progress
-
 # Liberty overview
 
 * [WebSphere Liberty built on Open Liberty](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) (WL docs)
@@ -169,3 +153,18 @@ Suggested article/video ideas:
 * Liberty operations for a tWAS operator
 * Code changes probably not needed...but if they are...
  
+# Source formats
+
+Each link is labelled to indicate its format:
+
+* _OL docs_: [Open Liberty docs](https://openliberty.io/docs)
+* _OL guides_: [Open Liberty developer guides](https://openliberty.io/guides)
+* _WL docs_: WebSphere Liberty docs
+* IBM Redbooks
+  * _RB Liberty admin_: [IBM WebSphere Application Server V8.5 Administration and Configuration Guide for Liberty Profile](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf)
+* _IBM Developer_: article or tutorial on developer.ibm.com
+* _slides_: various presentation slides
+* _video_: video on YouTube or IBM site
+* _article_: article on non-IBM website
+* _internal_: currently IBM-internal only
+* _wip_: work in progress
