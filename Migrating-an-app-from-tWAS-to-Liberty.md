@@ -29,7 +29,7 @@
   * [Liberty developer guides](https://openliberty.io/guides/) (OL guides)
 
 
-## Liberty architecture
+## Liberty architecture overview
 
 * [Liberty capabilities (programming models and services) are organized into modular features](https://openliberty.io/docs/latest/reference/feature/feature-overview.html) (OL docs)
 * [Liberty server configuration overview](https://openliberty.io/docs/latest/reference/config/server-configuration-overview.html) (OL docs)
@@ -37,7 +37,7 @@
 * [Liberty architecture overview](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture) (WL docs)
 * [Liberty architecture overview, p8-20](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf) (RB Liberty admin)
 
-## Liberty operations
+## Liberty operations overview
 
 * [Liberty "demystified"](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal)
 
@@ -51,7 +51,7 @@ Deployment options:
   * [Cost-effective options for Java modernization](https://community.ibm.com/community/user/viewdocument/ear-and-ama-cost-effective-options?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
 
 
-## Liberty application support
+## Liberty application support overview
 
 * [WebSphere Liberty and Open Liberty table of features](https://ibm.ent.box.com/file/257278582790?v=LibertyPeriodicTable) (slides)
 * [MicroProfile](https://openliberty.io/docs/latest/microprofile.html) (OL docs)
