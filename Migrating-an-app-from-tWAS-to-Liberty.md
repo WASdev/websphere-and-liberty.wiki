@@ -111,6 +111,8 @@ While tWAS applications are largely compatible with running on Liberty, Liberty 
   * [Creating RESTful web service](https://openliberty.io/guides/rest-intro.html)
   * [Securing a web application](https://openliberty.io/guides/security-intro.html)
 
+* How to learn about and get started with Maven builds and Liberty's dev tools?
+
  (selected guides; Database related guide, Transaction etc. - bootcamp level, helloworld app.)
 * Resources list (eg openliberty.io/guides)
 
@@ -120,6 +122,19 @@ While tWAS applications are largely compatible with running on Liberty, Liberty 
 * Follow migration plan in AMA (show examples or what it provides)
 * AMA, Dev Tools, WCA4J...
 * Hint to “issues to look out for” 
+
+| Topic | Resources available (description, link, and type)| Sources of info to create missing resources |
+| --- | --- | --- |
+| Step by step migration  | [Getting started with application modernization](https://developer.ibm.com/learningpaths/get-started-application-modernization/); [Modernizing applications to use WebSphere Liberty](https://developer.ibm.com/learningpaths/app-mod-liberty/) (needs updating to not focus on only WHE) |
+| Beginner steps on getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers) |[add resources here] |
+| Scanning estate and choosing an application for migration, create migration plan  |[add resources here] |
+| Planning migration  |[What is application modernization? (concepts on ibm.com)](https://www.ibm.com/think/topics/application-modernization); [Java Application Modernization Playbook](https://ibm.github.io/app-mod-journey/tree/index.html); [Tour of App Mod Playbook (video)](https://www.youtube.com/watch?v=iyLrL-S0UjM) |
+| Planning migration - **Follow migration plan in AMA** (show examples or what it provides) |[add resources here] |
+| Planning migration - **Tips: sequence and “how” for known cases**  |[add resources here] |
+| Planning migration -  Tips: sequence and “how” for known cases - **Migrate and then update Java version** |[add resources here] |
+| Planning migration -  Tips: sequence and “how” for known cases - **Types of issues the report covers and doesn't cover** |[add resources here] |
+| Planning migration -  Tips: sequence and “how” for known cases - **Where to start when you receive the report** |[add resources here] |
+| "I've got the AMA bundle, what do I do with it?" | [add here] |
 
 # Step-by-step migration of operations
 
@@ -155,9 +170,17 @@ Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node
 | Operations: How to do high availability (HA) on Liberty | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) |
 | Operations: How to move to Liberty without going to the cloud | |
 | Operations: Can I use Liberty in exactly the same way as tWAS? | |
-| How to automate JAX-RPC source code migration | [20250109 CAB session - Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
 | Technical    | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) (covers deploying on VMs, centralised mgment, admin console, scripting, IBM HTTP Server config, HA support, performance, licences, TA/AMA, cost) |
 | Technical: Scaling, administration, clusters     | [add] |
+| How to optimize routing setup for HTTP routing (eg F5, NGINX, Apache mod_rewrite)? | |
+| How to design continuous integration builds with Liberty's Maven plugin? | |
+| Issues to look out for, differences between WebSphere and Liberty and how to handle them | (create post from Monica and Barbara's presentation) |
+| **Managing Deployment Scripts without WAS ND**    |[Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) | 
+| Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Deploying Liberty on VM’s (Collectives or HTTP Proxy)**  | [Kevin's lab](https://techzone.ibm.com/collection/64073133d59dc60018783816) (internal) |
+| Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **How to configure Hardware Security Module (HSM) on z/OS on IBM Java on Liberty**    |[add resources here] | 
+| Hands-on demos/labs | [Tech Zone demos, VMs, presentations](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to VMs](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to OCP](https://techzone.ibm.com/collection/liberty-container-deployment-with-cp4apps-on-openshift-pot) (internal) |
+| How to migrate clusters, in particular session management and failover logic? | |
+| How to update deployment pipelines for Liberty? | |
 
 
 # Step-by-step migration of applications
@@ -172,8 +195,29 @@ What to do when, suggested sequence of steps
 * Deploying Liberty on VM’s (Collectives or HTTP Proxy) 
 * Remote transaction propagation between Remote EJB’s not supported
 
+| Topic | Resources available (description, link, and type)|
+| --- | --- |
+| Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Transaction management** |[add resources here] |
+| **Transaction Propagation between Remote EJB’s not supported**   | Laura is writing blog post. Will add when published. | 
+| How to migrate SOAP endpoints using JAX-RPC? | [Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
+| How to migrate authentication using DatabaseServerLoginModule? | |
+| How to validate migrated Filenet connections? | |
+| How to migrate WebSphere SIBus JMS messaging? | |
+| How to migrate hardcoded `InitialContext` or `java:global` lookups? | See [[InitialContext and java:global lookups]] |
+| How to migrate legacy Spring and Hibernate frameworks that don't support Java 17? Are there common pitfalls? | |
+| What are the differences in WAR structure and classloader locations between tWAS and Liberty? | |
+| Does it matter if some apps use javax and others use jakarta? Is it necessary to migrate fully to Jakarta 10? | |
+| How to validate integrations after migration? | |
+| How to manage third-party dependencies (JARs) in Liberty? | |
+| How to transition existing dashboards and alerts from WebSphere and other inputs to Liberty's JSON logging, MicroProfile Metrics, and OpenTelemetry? | |
+| How to migrate certificates from WebSphere to Liberty's TLS setups for keyStore and SSL? | |
+| How to transition WARs/EARs to Liberty? | |
+| How to configure AD, LDAP, SPNEGO, SAML, OIDC on Liberty? | |
+| Any compatibility issues to watch for moving from Java 8 (Oracle or IBM) to Java 17 (OpenJDK distributions)? | |
+| How to automate JAX-RPC source code migration | [20250109 CAB session - Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
 
-Suggested article/video ideas:
+
+# Suggested article/video ideas
 * I can do x on tWAS, how do I do x on Liberty?
 * Liberty operations for a tWAS operator
 * Code changes probably not needed...but if they are...
