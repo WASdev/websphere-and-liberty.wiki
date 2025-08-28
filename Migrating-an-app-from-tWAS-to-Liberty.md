@@ -70,6 +70,8 @@ Deployment options:
 
 # Overview of differences between Liberty and WebSphere
 
+(LC: Ultimately, I think this would be more useful to be framed in terms of goals, as "I do it this way on WebSphere; how should I do it on Liberty?", rather than highlighting the differences.)
+
 ## Architectural differences overview
 
 * Article/video needed? Based on sources:
@@ -136,7 +138,7 @@ While tWAS applications are largely compatible with running on Liberty, Liberty 
 | Planning migration -  Tips: sequence and “how” for known cases - **Where to start when you receive the report** |[add resources here] |
 | "I've got the AMA bundle, what do I do with it?" | [add here] |
 
-# Step-by-step migration of operations
+# How to migrate operations to Liberty
 
 What to do when, suggested sequence of steps
 
@@ -150,7 +152,6 @@ What to do when, suggested sequence of steps
   * [Kubernetes guides](https://openliberty.io/guides/#kubernetes) (OL guides)
   * [Running WebSphere Liberty in a container](https://www.ibm.com/docs/en/was-liberty/base?topic=running-websphere-liberty-in-container) (WL docs)
 
-(LC: Ultimately, I think this would be more useful to be framed in terms of goals, as "I do it this way on WebSphere; how should I do it on Liberty?", rather than highlighting the differences.)
 | Topic | Resources available (description, link, and type)| Sources of info to create missing resources |
 | --- | --- | --- |
 | Operations: Moving from Admin Console to Liberty admin center, EAseJ, MoRE, etc. |  | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal); [Liberty Admin Center](https://openliberty.io/docs/latest/admin-center.html); [WebSphere admin console](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-using-administrative-console); [wsadmin scripting](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-getting-started-wsadmin-scripting);|
@@ -183,7 +184,7 @@ Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node
 | How to update deployment pipelines for Liberty? | |
 
 
-# Step-by-step migration of applications
+# How to migrate applications to run on Liberty
 
 Tips: sequence and “how” for known cases
 What to do when, suggested sequence of steps 
