@@ -1,50 +1,163 @@
-# Welcome to the Liberty Migration wiki! #
+(This page duplicates the content on the [[Home]] page while I'm reorganising the information.)
+
+# Liberty overview
+
+* [WebSphere Liberty built on Open Liberty](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) (WL docs)
+* Economics of Liberty (wip - see Mac and Seongwook)
+* Maybe needs an intro to Liberty from a tWAS perspective? (based on the articles below and knowledge of what a tWAS admin knows already)
+* Need article to give an overview of various target platforms for apps (eg MoRE (Liberty with tWAS operations), EASeJ (Liberty on SaaS), Liberty on VM, Liberty in containers, etc) and when to choose them.
+
+## Why Liberty
+
+* [6 Reasons for WebSphere Liberty](https://developer.ibm.com/articles/6-reasons-why-open-liberty-is-an-ideal-choice-for-developing-and-deploying-microservices/) (IBM Developer)
+* [Why cloud-native developers love Liberty](https://developer.ibm.com/articles/why-cloud-native-java-developers-love-liberty/) (IBM Developer)
+* Operations:
+  * [Effortless updates require a zero-migration policy](https://foojay.io/today/effortless-updates-zero-migration/) (article)
+  * [Zero migration](https://openliberty.io/docs/latest/zero-migration-architecture.html) (OL docs)
+  * Grace's performance article based on Vijay's TechXchange talk (wip - see Laura)
+* Developers:
+  * [Five Java Developer Must-Haves for Ultra-Fast Startup Solutions](https://dzone.com/articles/five-java-developer-must-haves-for-ultra-fast-star) (article)
+  * [Java Virtual Threads: A Case Study](https://www.infoq.com/articles/java-virtual-threads-a-case-study/) (article)
+  * [Dev mode](https://openliberty.io/docs/latest/development-mode.html) (OL docs)
+  * [Dev mode](https://youtu.be/QDLEr0mTwxM?si=hMhzBI6fIzi_Z751) (video)
+  * [Easily enhance your modernized Java EE applications with Liberty and dev mode](https://youtu.be/XBW7RUdwb-0?si=EqCs8DYz-a1D7kdM) (video)
+  * [Liberty Tools in Visual Studio Code](https://foojay.io/today/effective-cloud-native-development-open-liberty-vs-code/) (article)
+  * [Developer Deep Dive of Liberty Tools for Visual Studio Code](https://youtu.be/TOfQi-C8AEU?si=BPCi9OG3Ip6hDQPS) (video; we also have several short snippets)
+  * [Liberty Tools in Eclipse IDE (Foojay.io)](https://foojay.io/today/effective-cloud-native-development-eclipse-ide-open-liberty/) (article)
+  * [Liberty Tools in IntelliJ IDE (Foojay.io)](https://foojay.io/today/effective-cloud-native-java-app-development-with-open-liberty-in-intellij-idea/) (article)
+  * [Developer Deep Dive of Liberty Tools for IntelliJ IDEA](https://youtu.be/O-dN3yHSPdQ?si=3vB7YTgNlmlpDu2f) (video)
+  * [Liberty developer guides](https://openliberty.io/guides/) (OL guides)
 
 
-# Request
-We are assembling **all** content on Liberty and migrating from WebSphere to Liberty. Please add **any** resources you are aware of. If there are any topics not covered here, please add them to the bottom of the table.
-_If you are aware of any resources that aren't listed, please add them, even if the topic is covered by another resource_
+## Liberty architecture overview
 
-Currently reorganising this content here: [[Migrating an app from tWAS to Liberty]]
+* [Liberty capabilities (programming models and services) are organized into modular features](https://openliberty.io/docs/latest/reference/feature/feature-overview.html) (OL docs)
+* [Liberty server configuration overview](https://openliberty.io/docs/latest/reference/config/server-configuration-overview.html) (OL docs)
+* [Liberty directories and properties](https://openliberty.io/docs/latest/reference/directory-locations-properties.html) (OL docs)
+* [Liberty architecture overview](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture) (WL docs)
+* [Liberty architecture overview, p8-20](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf) (RB Liberty admin)
 
-## Liberty Overview
-| Topic |  Resources available (description, link, and type)| Sources to create missing resources |
-| --- | --- | -- |
-| Liberty overview - Architecture  | [Liberty features overview](https://openliberty.io/docs/latest/reference/feature/feature-overview.html); [Liberty periodic table of features](https://ibm.box.com/v/LibertyPeriodicTable); [Liberty server config overview](https://openliberty.io/docs/latest/reference/config/server-configuration-overview.html); [Liberty directories and properties](https://openliberty.io/docs/latest/reference/directory-locations-properties.html); [Liberty architecture](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture);  [Liberty architecture (admin redbook p8-20)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf);  |
-| Liberty and deployment solutions   | [add] | Need overview of various platforms and when to choose them. |
-| Liberty and deployment solutions: Open Liberty   | [Open Liberty cloud deployment guides](https://openliberty.io/guides/#cloud_deployment); [Kubernetes guides](https://openliberty.io/guides/#kubernetes) |
-| Liberty and deployment solutions: Liberty on containers   | [Best Practices running WebSphere Liberty in containers in production](https://community.ibm.com/community/user/viewdocument/best-practices-running-websphere-li?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments); [Running WebSphere Liberty in a container](https://www.ibm.com/docs/en/was-liberty/base?topic=running-websphere-liberty-in-container) |
-| Liberty and deployment solutions: Liberty on VMs   | [add] |
-| Liberty and deployment solutions: EaseJ   |  [EASeJ update and demo](https://community.ibm.com/community/user/viewdocument/wasliberty-cab-spontaneous-ease?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
-| Liberty and deployment solutions: MoRE   | [add] |
-| Liberty and deployment solutions: EAR   | [Enterprise Application Runtimes - announcement and demo!](https://community.ibm.com/community/user/viewdocument/enterprise-application-runtimes-a?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments); [EAR and AMA: Cost-effective options for your Java strategy](https://community.ibm.com/community/user/viewdocument/ear-and-ama-cost-effective-options?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
-| Economics of Liberty   |  | Being worked on by Mac and Seongwook |
-| Why Liberty | [6 Reasons for WebSphere Liberty (IBM Developer)](https://developer.ibm.com/articles/6-reasons-why-open-liberty-is-an-ideal-choice-for-developing-and-deploying-microservices/); [Why cloud-native developers love Liberty (IBM Developer)](https://developer.ibm.com/articles/why-cloud-native-java-developers-love-liberty/) |
-| Why Liberty - operations | [Effortless updates require a zero-migration policy (Foojay.io)](https://foojay.io/today/effortless-updates-zero-migration/); [Zero migration](https://openliberty.io/docs/latest/zero-migration-architecture.html) |
-| Why Liberty - performance | [Five Java Developer Must-Haves for Ultra-Fast Startup Solutions (DZone.com)](https://dzone.com/articles/five-java-developer-must-haves-for-ultra-fast-star); [Java Virtual Threads: A Case Study (InfoQ.com)](https://www.infoq.com/articles/java-virtual-threads-a-case-study/); Grace's performance article based on Vijay's TechXchange talk (in progress with Laura) |
-| Why Liberty - developers | [Dev mode](https://openliberty.io/docs/latest/development-mode.html); [Dev mode video](https://youtu.be/QDLEr0mTwxM?si=hMhzBI6fIzi_Z751); [Easily enhance your modernized Java EE applications with Liberty and dev mode (video)](https://youtu.be/XBW7RUdwb-0?si=EqCs8DYz-a1D7kdM); [Liberty Tools in Visual Studio Code (Foojay.io)](https://foojay.io/today/effective-cloud-native-development-open-liberty-vs-code/); [Developer Deep Dive of Liberty Tools for Visual Studio Code](https://youtu.be/TOfQi-C8AEU?si=BPCi9OG3Ip6hDQPS) (we also have several short snippets of this video);[Liberty Tools in Eclipse IDE (Foojay.io)](https://foojay.io/today/effective-cloud-native-development-eclipse-ide-open-liberty/); [Liberty Tools in IntelliJ IDE (Foojay.io)](https://foojay.io/today/effective-cloud-native-java-app-development-with-open-liberty-in-intellij-idea/); [Developer Deep Dive of Liberty Tools for IntelliJ IDEA (video)](https://youtu.be/O-dN3yHSPdQ?si=3vB7YTgNlmlpDu2f); [Liberty developer guides](https://openliberty.io/guides/) |
-| WebSphere Liberty and Open Liberty | [WebSphere Liberty built on Open Liberty (Liberty docs)](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) |
-| Liberty support for Java and frameworks | [Java SE support](https://openliberty.io/docs/latest/java-se.html); [Jakarta EE](https://openliberty.io/docs/latest/jakarta-ee.html); [MicroProfile](https://openliberty.io/docs/latest/microprofile.html) |
-| How to run Liberty in containers | [Best practices running Liberty in containers (Kevin G talk)](https://ibm.box.com/s/s95184uv9uym2wdunz699ajsof2xh8vr) (internal) |  |
+## Liberty operations overview
+
+* [Liberty "demystified"](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal)
+
+Deployment options:
+
+* Deploying Liberty servers on traditional VMs:
+  * [Deploying Liberty servers in a tWAS environment with MoRE](https://community.ibm.com/community/user/viewdocument/enterprise-application-runtimes-a?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
+  * [Cost-effective options for Java modernization](https://community.ibm.com/community/user/viewdocument/ear-and-ama-cost-effective-options?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
+* Deploying Liberty servers in containers
+  * [Deploying to SaaS with EASeJ](https://community.ibm.com/community/user/viewdocument/wasliberty-cab-spontaneous-ease?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
+  * [Cost-effective options for Java modernization](https://community.ibm.com/community/user/viewdocument/ear-and-ama-cost-effective-options?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
 
 
-## Build a new app (to get to know Liberty)
-| Topic | Resources available (description, link, and type)|
-| --- | --- |
-| Build a new app (to get to know Liberty)  | [Getting Started with Open Liberty](https://openliberty.io/guides/getting-started.html) (developer guide on openliberty.io); [Creating a RESTful web service guide](https://openliberty.io/guides/rest-intro.html) |
-| Start with new app to learn Liberty. - bootcamp level, helloworld app.  | [Open Liberty persistence guides](https://openliberty.io/guides/#persistence); [Starter (generate starter project)](https://openliberty.io/start/); [Open Liberty security guides](https://openliberty.io/guides/#security); [Build tools guides](https://openliberty.io/guides/#build); [Test tools guides](https://openliberty.io/guides/#test); [Containerization guides](https://openliberty.io/guides/#containerize) |
-| Values of Liberty (in action) | [How to package your cloud-native Java application for rapid startup (OpenLiberty.io)](https://openliberty.io/blog/2023/06/29/rapid-startup-instanton.html)  |
-| Special cases: Springboot on Liberty   | [How to Containerize Your Spring Boot Application for Rapid Startup (DZone.com)](https://dzone.com/articles/containerize-spring-boot-app-for-rapid-startup); [Running a Spring Boot 3.x application WAR file on Liberty](https://openliberty.io/blog/2024/05/01/spring-boot-3.html); [all Spring Boot blog posts on openliberty.io](https://openliberty.io/blog/?search=spring); missing: "a complete demo/guide that connects our three flagship enterprise products (WebSphere, DB2, MQ) with a spring boot application using Liberty InstantOn to scale to zero on OpenShift and then also show how Semeru cloud compiler can be enabled with Liberty operators to reduce rampup time even more efficiently."; [Spring Boot performance](https://ibm-cloud.slack.com/archives/C30NGTBFS/p1753465423611499) (internal) |
+## Liberty application support overview
 
+* [WebSphere Liberty and Open Liberty table of features](https://ibm.ent.box.com/file/257278582790?v=LibertyPeriodicTable) (slides)
+* [MicroProfile](https://openliberty.io/docs/latest/microprofile.html) (OL docs)
+  * [MicroProfile version support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-microprofile-programming-model-support) (WL docs)
+* [Jakarta EE and Java SE](https://openliberty.io/docs/latest/jakarta-ee.html) (OL docs)
+  * [Java SE support](https://openliberty.io/docs/latest/java-se.html) (OL docs)
+  * [Jakarta EE 10 support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-jakarta-ee-10-programming-model-support) (WL docs)
+  * [Jakarta EE 9.1 support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-jakarta-ee-91-programming-model-support) (WL docs)
+  * [Jakarta EE 8 and Java EE 8 support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-jakarta-java-ee-8-in-liberty) (WL docs)
+  * [Java EE 7 support](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-java-ee-7-programming-model-support) (WL docs)
+  * [Java EE 6 support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-java-ee-6-programming-model-support) (WL docs)
+  * [Spring Boot support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-spring-boot-programming-model-support) (WL docs)
+* [Liberty externals support](https://www.ibm.com/docs/en/was-liberty/base?topic=architecture-liberty-externals-support) (WL docs)
 
+* [Liberty Tools for IDEs](https://openliberty.io/docs/latest/develop-liberty-tools.html) (OL docs)
 
-## Differences between Liberty and WebSphere
+# Overview of differences between Liberty and WebSphere
 
 (LC: Ultimately, I think this would be more useful to be framed in terms of goals, as "I do it this way on WebSphere; how should I do it on Liberty?", rather than highlighting the differences.)
+
+## Architectural differences overview
+
+* Article/video needed? Based on sources:
+  * [Liberty architecture](#liberty-architecture)
+  * [Liberty operations](#liberty-operations)
+  * [Liberty applications support](#liberty-application-support)
+  * [WebSphere architecture](https://www.ibm.com/docs/en/was/9.0.5?topic=websphere-application-server-overview)
+  * [WebSphere architecture (admin redbook p3-28)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248056.pdf)
+  * [WebSphere architecture (migration redbook p8-17)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248048.pdf)
+
+## Operational differences overview
+
+* Article/video needed. Cover the following topics at a high level:
+  * Administrative interfaces (admin console, wsadmin scripting) 
+  * VM vs container deployment
+  * Scaling
+  * Failover
+  * Centralized management
+  * etc? (see for list of topics [Liberty "demystified"](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal))
+
+(Provide links out to detailed instructions in later sections.)
+
+## Application architecture differences overview
+
+* Article/video needed. Cover the following topics at a high level:
+  * Java SE versions
+  * Java EE / Jakarta EE versions
+  * Remote transaction propagation between remote EJBs
+  * ? Other things likely to be flagged by binary scanner?
+
+(Provide links out to detailed instructions in later sections.)
+
+# Getting to know Liberty
+
+While tWAS applications are largely compatible with running on Liberty, Liberty is not identical to tWAS. Before you start to migrate a tWAS application to run on Liberty, it is worth becoming familiar with writing and running apps on Liberty. WebSphere Liberty is built on Open Liberty; apart from [a small number of additional capabilities in WebSphere Liberty](https://www.ibm.com/docs/en/was-liberty/nd?topic=liberty-overview), the WebSphere Liberty and Open Liberty runtimes are the same.
+
+* Build a new app
+  * [Getting started with Open Liberty](https://openliberty.io/guides/getting-started.html) (OL guide)
+  * [Generate a start project](https://openliberty.io/start/) (OL tools)
+  * [Building applications with Maven and Gradle](https://openliberty.io/guides/#build)
+  * [Creating RESTful web service](https://openliberty.io/guides/rest-intro.html) (OL guide)
+* Learning more about writing and deploying applications on Liberty
+  * [Securing applications](https://openliberty.io/guides/#security) (OL guide)
+  * [Accessing data from Liberty applications](https://openliberty.io/guides/#persistence) (OL guide)
+  * [Test tools](https://openliberty.io/guides/#test) (OL guide)
+  * [Containerizing applications on Liberty](https://openliberty.io/guides/#containerize) (OL guide)
+  * [How to package your cloud-native Java application for rapid startup](https://openliberty.io/blog/2023/06/29/rapid-startup-instanton.html) (OL blog)
+
+See [Other resources](#other-resources) for more help.
+
+# Planning a migration
+
+* Scanning estate and choosing an application for migration, create migration plan
+* Follow migration plan in AMA (show examples or what it provides)
+* AMA, Dev Tools, WCA4J...
+* Hint to “issues to look out for” 
+
 | Topic | Resources available (description, link, and type)| Sources of info to create missing resources |
 | --- | --- | --- |
-| Differences between Liberty and WebSphere - Architecture  |  | [Liberty features overview](https://openliberty.io/docs/latest/reference/feature/feature-overview.html); [Liberty periodic table of features](https://ibm.box.com/v/LibertyPeriodicTable); [Liberty server config overview](https://openliberty.io/docs/latest/reference/config/server-configuration-overview.html); [Liberty directories and properties](https://openliberty.io/docs/latest/reference/directory-locations-properties.html); [Liberty architecture](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture);  [Liberty architecture (admin redbook p8-20)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf); [WebSphere architecture](https://www.ibm.com/docs/en/was/9.0.5?topic=websphere-application-server-overview); [WebSphere architecture (admin redbook p3-28)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248056.pdf); [WebSphere architecture (migration redbook p8-17)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248048.pdf) |
-| Differences between Liberty and WebSphere - Operations |    | High-level overview/summary of the key points listed in the following rows of this table. |
+| Step by step migration  | [Getting started with application modernization](https://developer.ibm.com/learningpaths/get-started-application-modernization/); [Modernizing applications to use WebSphere Liberty](https://developer.ibm.com/learningpaths/app-mod-liberty/) (needs updating to not focus on only WHE) |
+| Beginner steps on getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers) |[add resources here] |
+| Scanning estate and choosing an application for migration, create migration plan  |[add resources here] |
+| Planning migration  |[What is application modernization? (concepts on ibm.com)](https://www.ibm.com/think/topics/application-modernization); [Java Application Modernization Playbook](https://ibm.github.io/app-mod-journey/tree/index.html); [Tour of App Mod Playbook (video)](https://www.youtube.com/watch?v=iyLrL-S0UjM) |
+| Planning migration - **Follow migration plan in AMA** (show examples or what it provides) |[add resources here] |
+| Planning migration - **Tips: sequence and “how” for known cases**  |[add resources here] |
+| Planning migration -  Tips: sequence and “how” for known cases - **Migrate and then update Java version** |[add resources here] |
+| Planning migration -  Tips: sequence and “how” for known cases - **Types of issues the report covers and doesn't cover** |[add resources here] |
+| Planning migration -  Tips: sequence and “how” for known cases - **Where to start when you receive the report** |[add resources here] |
+| "I've got the AMA bundle, what do I do with it?" | [add here] |
+
+# How to migrate operations to Liberty
+
+What to do when, suggested sequence of steps
+
+* Getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers)
+* Liberty on VMs
+  * KevinP's labs (internal)
+* Liberty in containers
+  * [Best practices running Liberty in containers (Kevin G talk)](https://ibm.box.com/s/s95184uv9uym2wdunz699ajsof2xh8vr) (internal)
+  * KevinP's labs (internal)
+  * [cloud deployment guides](https://openliberty.io/guides/#cloud_deployment) (OL guides)
+  * [Kubernetes guides](https://openliberty.io/guides/#kubernetes) (OL guides)
+  * [Running WebSphere Liberty in a container](https://www.ibm.com/docs/en/was-liberty/base?topic=running-websphere-liberty-in-container) (WL docs)
+
+| Topic | Resources available (description, link, and type)| Sources of info to create missing resources |
+| --- | --- | --- |
 | Operations: Moving from Admin Console to Liberty admin center, EAseJ, MoRE, etc. |  | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal); [Liberty Admin Center](https://openliberty.io/docs/latest/admin-center.html); [WebSphere admin console](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-using-administrative-console); [wsadmin scripting](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-getting-started-wsadmin-scripting);|
 | Operations: How to secure the server configuration on Liberty | [Security Configuration Hardening docs](https://openliberty.io/docs/latest/security-hardening.html) |  | 
 | Operations: How to do centralised management in Liberty | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) |
@@ -62,44 +175,35 @@ Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node
 | Operations: How to do high availability (HA) on Liberty | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) |
 | Operations: How to move to Liberty without going to the cloud | |
 | Operations: Can I use Liberty in exactly the same way as tWAS? | |
-| How to automate JAX-RPC source code migration | [20250109 CAB session - Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
 | Technical    | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) (covers deploying on VMs, centralised mgment, admin console, scripting, IBM HTTP Server config, HA support, performance, licences, TA/AMA, cost) |
 | Technical: Scaling, administration, clusters     | [add] |
-| Hint to differences to look for (more below under "step by step migration") | [add resources here]|
-
-
-
-
-## Resources available for migration
-| Topic | Resources available (description, link, and type)|
-| --- | --- |
-| Resources available for migration | [WebSphere Migration Knowledge Collection](https://www.ibm.com/support/pages/node/318851) (needs reviewing); [Migrating WebSphere Traditional Versions](https://www.ibm.com/support/pages/websphere-migration-knowledge-collection-migrating-websphere-traditional-versions) (needs reviewing/updating); [Migrating to Liberty](https://www.ibm.com/support/pages/node/318851) (needs reviewing/updating); [Migration info in WebSphere docs](https://www.ibm.com/docs/en/was-liberty/base?topic=migrating-applications-liberty) |
-| Resources available for migration: AMA | [AMA update and demo (Application Modernization Accelerator)](https://community.ibm.com/community/user/viewdocument/ama-update-and-demo-application-mo?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments)|
-| Resources available for migration: Dev Tools |[add resources here]|
-| Resources available for migration: WCA4J |[add resources here]|
-| Client Engineering for first app and complex apps  |[add resources here]|
-
-
-## Step by step migration
-| Topic | Resources available (description, link, and type)|
-| --- | --- |
-| Step by step migration  | [Getting started with application modernization](https://developer.ibm.com/learningpaths/get-started-application-modernization/); [Modernizing applications to use WebSphere Liberty](https://developer.ibm.com/learningpaths/app-mod-liberty/) (needs updating to not focus on only WHE) |
-| Beginner steps on getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers) |[add resources here] |
-| Scanning estate and choosing an application for migration, create migration plan  |[add resources here] |
-| Planning migration  |[What is application modernization? (concepts on ibm.com)](https://www.ibm.com/think/topics/application-modernization); [Java Application Modernization Playbook](https://ibm.github.io/app-mod-journey/tree/index.html); [Tour of App Mod Playbook (video)](https://www.youtube.com/watch?v=iyLrL-S0UjM) |
-| Planning migration - **Follow migration plan in AMA** (show examples or what it provides) |[add resources here] |
-| Planning migration - **Tips: sequence and “how” for known cases**  |[add resources here] |
-| Planning migration -  Tips: sequence and “how” for known cases - **Migrate and then update Java version** |[add resources here] |
-| Planning migration -  Tips: sequence and “how” for known cases - **Types of issues the report covers and doesn't cover** |[add resources here] |
-| Planning migration -  Tips: sequence and “how” for known cases - **Where to start when you receive the report** |[add resources here] |
-| "I've got the AMA bundle, what do I do with it?" | [add here] |
+| How to optimize routing setup for HTTP routing (eg F5, NGINX, Apache mod_rewrite)? | |
+| How to design continuous integration builds with Liberty's Maven plugin? | |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them | (create post from Monica and Barbara's presentation) |
-| Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Transaction management** |[add resources here] |
-| Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Managing Deployment Scripts without WAS ND**    |[Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) | 
-| Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Deploying Liberty on VM’s (Collectives or HTTP Proxy)**  | [Kevin's lab](https://techzone.ibm.com/collection/64073133d59dc60018783816) (internal) | 
-| Planning migration: Issues to look out for, differences between WebSphere and Liberty and how to handle them - **Transaction Propagation between Remote EJB’s not supported**   |[add resources here] Laura is writing blog post. Will add when published. | 
+| **Managing Deployment Scripts without WAS ND**    |[Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) | 
+| Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Deploying Liberty on VM’s (Collectives or HTTP Proxy)**  | [Kevin's lab](https://techzone.ibm.com/collection/64073133d59dc60018783816) (internal) |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **How to configure Hardware Security Module (HSM) on z/OS on IBM Java on Liberty**    |[add resources here] | 
 | Hands-on demos/labs | [Tech Zone demos, VMs, presentations](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to VMs](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to OCP](https://techzone.ibm.com/collection/liberty-container-deployment-with-cp4apps-on-openshift-pot) (internal) |
+| How to migrate clusters, in particular session management and failover logic? | |
+| How to update deployment pipelines for Liberty? | |
+
+
+# How to migrate applications to run on Liberty
+
+Tips: sequence and “how” for known cases
+What to do when, suggested sequence of steps 
+
+* Migrate and then update Java version 
+* Issues to look out for, differences between WebSphere and Liberty and how to handle them 
+* Transaction management
+* Managing Deployment Scripts without WAS ND 
+* Deploying Liberty on VM’s (Collectives or HTTP Proxy) 
+* Remote transaction propagation between Remote EJB’s not supported
+
+| Topic | Resources available (description, link, and type)|
+| --- | --- |
+| Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Transaction management** |[add resources here] |
+| **Transaction Propagation between Remote EJB’s not supported**   | Laura is writing blog post. Will add when published. | 
 | How to migrate SOAP endpoints using JAX-RPC? | [Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
 | How to migrate authentication using DatabaseServerLoginModule? | |
 | How to validate migrated Filenet connections? | |
@@ -108,22 +212,17 @@ Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node
 | How to migrate legacy Spring and Hibernate frameworks that don't support Java 17? Are there common pitfalls? | |
 | What are the differences in WAR structure and classloader locations between tWAS and Liberty? | |
 | Does it matter if some apps use javax and others use jakarta? Is it necessary to migrate fully to Jakarta 10? | |
-| How to migrate clusters, in particular session management and failover logic? | |
 | How to validate integrations after migration? | |
-| How to update deployment pipelines for Liberty? | |
 | How to manage third-party dependencies (JARs) in Liberty? | |
-| How to learn about and get started with Maven builds and Liberty's dev tools? | |
 | How to transition existing dashboards and alerts from WebSphere and other inputs to Liberty's JSON logging, MicroProfile Metrics, and OpenTelemetry? | |
 | How to migrate certificates from WebSphere to Liberty's TLS setups for keyStore and SSL? | |
 | How to transition WARs/EARs to Liberty? | |
 | How to configure AD, LDAP, SPNEGO, SAML, OIDC on Liberty? | |
 | Any compatibility issues to watch for moving from Java 8 (Oracle or IBM) to Java 17 (OpenJDK distributions)? | |
-| How to optimize routing setup for HTTP routing (eg F5, NGINX, Apache mod_rewrite)? | |
-| How to design continuous integration builds with Liberty's Maven plugin? | |
+| How to automate JAX-RPC source code migration | [20250109 CAB session - Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
+| How to run Spring Boot apps on Liberty | [How to Containerize Your Spring Boot Application for Rapid Startup (DZone.com)](https://dzone.com/articles/containerize-spring-boot-app-for-rapid-startup); [Running a Spring Boot 3.x application WAR file on Liberty](https://openliberty.io/blog/2024/05/01/spring-boot-3.html); [all Spring Boot blog posts on openliberty.io](https://openliberty.io/blog/?search=spring); missing: "a complete demo/guide that connects our three flagship enterprise products (WebSphere, DB2, MQ) with a spring boot application using Liberty InstantOn to scale to zero on OpenShift and then also show how Semeru cloud compiler can be enabled with Liberty operators to reduce rampup time even more efficiently."; [Spring Boot performance](https://ibm-cloud.slack.com/archives/C30NGTBFS/p1753465423611499) (internal) |
 
-
-
-## Other topics (not covered above regardless if there are existing resources)
+# Other resources
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
 | OSS libraries |[add resources here] | 
@@ -134,3 +233,26 @@ Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node
 | What's new in Liberty? | [Open Liberty release blog posts](https://openliberty.io/guides/); [Quarterly webinars](https://community.ibm.com/community/user/groups/community-home/recent-community-events?communitykey=5c4ba155-561a-4794-9883-bb0c6164e14e); [Open Liberty LinkedIn page](https://www.linkedin.com/company/openlibertyio) |
 | Online forums | [WebSphere & Liberty TechXchange community](https://community.ibm.com/community/user/communities/community-home?CommunityKey=5c4ba155-561a-4794-9883-bb0c6164e14e); [WebSphere & Liberty Customer Advisory Board (CAB) TechXchange community](https://community.ibm.com/community/user/groups/community-home?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=groupdetails) |
 | Videos | [Laura's backups of ExpertTV etc](https://ibm.box.com/s/p5oiyeke5f46wqxwsw3y7ow157feb5i3) (internal); [Grace's video audit](https://ibm.box.com/s/fanhkrkddgz8fd8y0zaob9df4xv0k83a) (internal) Videos cover topics listed on this whole page but all videos probably need updating. |
+
+# Suggested article/video ideas
+* I can do x on tWAS, how do I do x on Liberty?
+* Liberty operations for a tWAS operator
+* Code changes probably not needed...but if they are...
+ 
+# Source formats
+
+Each link is labelled to indicate its format:
+
+* _OL docs_: [Open Liberty docs](https://openliberty.io/docs)
+* _OL guides_: [Open Liberty developer guides](https://openliberty.io/guides)
+* _OL tools_: [Open Liberty starter](https://openliberty.io/start/) and [Liberty Tools for IDEs](https://openliberty.io/docs/latest/develop-liberty-tools.html)
+* _OL blog_: [Open Liberty blog](https://openliberty.io/blog)
+* _WL docs_: WebSphere Liberty docs
+* IBM Redbooks
+  * _RB Liberty admin_: [IBM WebSphere Application Server V8.5 Administration and Configuration Guide for Liberty Profile](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf)
+* _IBM Developer_: article or tutorial on developer.ibm.com
+* _slides_: various presentation slides
+* _video_: video on YouTube or IBM site
+* _article_: article on non-IBM website
+* _internal_: currently IBM-internal only
+* _wip_: work in progress
