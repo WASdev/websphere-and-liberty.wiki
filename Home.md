@@ -1,5 +1,3 @@
-(This page duplicates the content on the [[Home]] page while I'm reorganising the information.)
-
 # Liberty overview
 
 * [WebSphere Liberty built on Open Liberty](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) (WL docs)
