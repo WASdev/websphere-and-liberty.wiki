@@ -6,7 +6,7 @@
 * Economics of Liberty (wip - see Mac and Seongwook)
 * Maybe needs an intro to Liberty from a tWAS perspective? (based on the articles below and knowledge of what a tWAS admin knows already)
 * Need article to give an overview of various target platforms for apps (eg MoRE (Liberty with tWAS operations), EASeJ (Liberty on SaaS), Liberty on VM, Liberty in containers, etc) and when to choose them.
-* [[Liberty downloads and licensing]]
+* Liberty downloads and licensing options and guidance
 
 ## Why Liberty
 
