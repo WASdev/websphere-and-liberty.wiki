@@ -130,6 +130,8 @@ See [Other resources](#other-resources) for more help.
 
 # Planning a migration
 
+* [Getting started with application modernization](https://developer.ibm.com/learningpaths/get-started-application-modernization/) (IBM Developer; needs updating)
+* [Modernizing applications to use WebSphere Liberty](https://developer.ibm.com/learningpaths/app-mod-liberty/) (IBM Developer; needs updating)
 * Scanning estate and choosing an application for migration, create migration plan
 * Follow migration plan in AMA (show examples or what it provides)
 * AMA, Dev Tools, WCA4J...
@@ -138,7 +140,6 @@ See [Other resources](#other-resources) for more help.
 
 | Topic | Resources available (description, link, and type)| Sources of info to create missing resources |
 | --- | --- | --- |
-| Step by step migration  | [Getting started with application modernization](https://developer.ibm.com/learningpaths/get-started-application-modernization/); [Modernizing applications to use WebSphere Liberty](https://developer.ibm.com/learningpaths/app-mod-liberty/) (needs updating to not focus on only WHE) |
 | Beginner steps on getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers) |[add resources here] |
 | Scanning estate and choosing an application for migration, create migration plan  |[add resources here] |
 | Planning migration  |[What is application modernization? (concepts on ibm.com)](https://www.ibm.com/think/topics/application-modernization); [Java Application Modernization Playbook](https://ibm.github.io/app-mod-journey/tree/index.html); [Tour of App Mod Playbook (video)](https://www.youtube.com/watch?v=iyLrL-S0UjM) |
