@@ -239,6 +239,7 @@ What to do when, suggested sequence of steps
 
 (these should be organised/presented according to what they demo and/or by industry, etc so they're easily retrieved)
 
+* [How to deploy an Open Liberty InstantOn app to OpenShift Local](https://thechalkboards.com/how-to-deploy-an-open-liberty-instanton-app-to-openshift-local/)
 * [Modernizing Software Architecture with MicroProfile and Open Liberty](https://www.ibm.com/case-studies/blog/modernizing-software-architecture-with-microprofile-and-open-liberty)
 * [Open Liberty in Action - Primeur’s data integration platform](https://openliberty.io/blog/2023/09/20/Primeur.html)
 * [PowerM](https://www.ibm.com/case-studies/govt-dept-in-morocco)
@@ -254,7 +255,7 @@ What to do when, suggested sequence of steps
 * [IBM CIO org](https://www.ibm.com/think/insights/ibm-cio-a-client-zero-to-application-modernization)
 * [IBM CIO org 2](https://www.linkedin.com/pulse/modernizing-legacy-applications-kathryn-guarini/)
 * [Canon Europe](https://www.ibm.com/case-studies/canoneuropevideo4)
-* [GBM](https://www.ibm.com/case-studies/gbm);
+* [GBM](https://www.ibm.com/case-studies/gbm)
 
 # Training
 
