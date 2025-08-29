@@ -130,25 +130,30 @@ See [Other resources](#other-resources) for more help.
 
 # Planning a migration
 
+* [What is application modernization? (concepts on ibm.com)](https://www.ibm.com/think/topics/application-modernization)
+* [Java Application Modernization Playbook](https://ibm.github.io/app-mod-journey/tree/index.html)
+* [Tour of App Mod Playbook](https://www.youtube.com/watch?v=iyLrL-S0UjM) (video)
 * [Getting started with application modernization](https://developer.ibm.com/learningpaths/get-started-application-modernization/) (IBM Developer; needs updating)
 * [Modernizing applications to use WebSphere Liberty](https://developer.ibm.com/learningpaths/app-mod-liberty/) (IBM Developer; needs updating)
+* [WebSphere Migration Knowledge Collection](https://www.ibm.com/support/pages/node/318851) (needs reviewing)
+* [Migrating WebSphere Traditional Versions](https://www.ibm.com/support/pages/websphere-migration-knowledge-collection-migrating-websphere-traditional-versions) (needs reviewing/updating)
+* [Migrating to Liberty](https://www.ibm.com/support/pages/node/318851) (needs reviewing/updating)
+* [Migration info in WebSphere docs](https://www.ibm.com/docs/en/was-liberty/base?topic=migrating-applications-liberty) (docs)
 * Scanning estate and choosing an application for migration, create migration plan
-* Follow migration plan in AMA (show examples or what it provides)
+* Follow migration plan in AMA (show examples or what it provides); "I've got the AMA bundle, what do I do with it?" 
 * AMA, Dev Tools, WCA4J...
   * [Application Modernization Accelerator](https://www.ibm.com/docs/en/ama) (docs)
+  * [AMA update and demo (Application Modernization Accelerator)](https://community.ibm.com/community/user/viewdocument/ama-update-and-demo-application-mo?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
+  * Dev Tools
+  * WCA4J
 * Hint to “issues to look out for” 
 
 | Topic | Resources available (description, link, and type)| Sources of info to create missing resources |
 | --- | --- | --- |
-| Beginner steps on getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers) |[add resources here] |
-| Scanning estate and choosing an application for migration, create migration plan  |[add resources here] |
-| Planning migration  |[What is application modernization? (concepts on ibm.com)](https://www.ibm.com/think/topics/application-modernization); [Java Application Modernization Playbook](https://ibm.github.io/app-mod-journey/tree/index.html); [Tour of App Mod Playbook (video)](https://www.youtube.com/watch?v=iyLrL-S0UjM) |
-| Planning migration - **Follow migration plan in AMA** (show examples or what it provides) |[add resources here] |
 | Planning migration - **Tips: sequence and “how” for known cases**  |[add resources here] |
 | Planning migration -  Tips: sequence and “how” for known cases - **Migrate and then update Java version** |[add resources here] |
 | Planning migration -  Tips: sequence and “how” for known cases - **Types of issues the report covers and doesn't cover** |[add resources here] |
 | Planning migration -  Tips: sequence and “how” for known cases - **Where to start when you receive the report** |[add resources here] |
-| "I've got the AMA bundle, what do I do with it?" | [add here] |
 
 # How to migrate operations to Liberty
 
@@ -230,13 +235,40 @@ What to do when, suggested sequence of steps
 | How to automate JAX-RPC source code migration | [20250109 CAB session - Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
 | How to run Spring Boot apps on Liberty | [How to Containerize Your Spring Boot Application for Rapid Startup (DZone.com)](https://dzone.com/articles/containerize-spring-boot-app-for-rapid-startup); [Running a Spring Boot 3.x application WAR file on Liberty](https://openliberty.io/blog/2024/05/01/spring-boot-3.html); [all Spring Boot blog posts on openliberty.io](https://openliberty.io/blog/?search=spring); missing: "a complete demo/guide that connects our three flagship enterprise products (WebSphere, DB2, MQ) with a spring boot application using Liberty InstantOn to scale to zero on OpenShift and then also show how Semeru cloud compiler can be enabled with Liberty operators to reduce rampup time even more efficiently."; [Spring Boot performance](https://ibm-cloud.slack.com/archives/C30NGTBFS/p1753465423611499) (internal) |
 
+# Client case studies
+
+(these should be organised/presented according to what they demo and/or by industry, etc so they're easily retrieved)
+
+* [Modernizing Software Architecture with MicroProfile and Open Liberty](https://www.ibm.com/case-studies/blog/modernizing-software-architecture-with-microprofile-and-open-liberty)
+* [Open Liberty in Action - Primeur’s data integration platform](https://openliberty.io/blog/2023/09/20/Primeur.html)
+* [PowerM](https://www.ibm.com/case-studies/govt-dept-in-morocco)
+* [Blue Cross Blue Shield of South Carolina](https://www.ibm.com/case-studies/bluecross-blueshield-of-south-carolina)
+* [Redbridge](https://www.ibm.com/case-studies/redbridge)
+* [FlowFactor](https://www.ibm.com/case-studies/flowfactor)
+* [FlowFactor re InstantOn](https://www.ibm.com/new/announcements/ibm-websphere-liberty-announces-instanton-for-cloud-native-java)
+* [Hera Spa](https://www.ibm.com/case-studies/hera-spa); [IDC report of dev efficiency with Liberty](https://www.ibm.com/account/reg/us-en/signup?formid=urx-52553); [Bernhardt](https://www.ibm.com/case-studies/bernhardt-furniture)
+* [Alinma Bank](https://www.ibm.com/case-studies/alinma-bank-websphere-liberty)
+* [Financial institution in Saudia Arabia](https://thechalkboards.com/websphere-liberty-and-the-value-of-websphere-hybrid-edition/)
+* [Carey International](https://www.ibm.com/case-studies/carey-international)
+* [Discover](https://www.ibm.com/think/insights/application-modernization-at-discover-the-need-to-modernize)
+* [IBM CIO org](https://www.ibm.com/think/insights/ibm-cio-a-client-zero-to-application-modernization)
+* [IBM CIO org 2](https://www.linkedin.com/pulse/modernizing-legacy-applications-kathryn-guarini/)
+* [Canon Europe](https://www.ibm.com/case-studies/canoneuropevideo4)
+* [GBM](https://www.ibm.com/case-studies/gbm);
+
+# Training
+
+* Training - developers
+  * [Liberty Developer Essentials badge](https://www.credly.com/org/ibm/badge/liberty-developer-essentials) (free badge developers can earn through Credly)
+  * [IBM Certified Developer – Cloud Native Java with IBM Liberty](https://www.ibm.com/training/certification/ibm-certified-developer-cloud-native-java-with-ibm-liberty-2023-C9004800) (certification exam)
+* Training - operations
+  * [Liberty: Installation and Multi-Server Management](https://www.ibm.com/training/course/liberty-installation-and-multi-server-management-ZA191G)
+
+
 # Other resources
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
-| OSS libraries |[add resources here] | 
-| Liberty case studies | (these should be organised/presented according to what they demo and/or by industry, etc so they're easily retrieved) [Modernizing Software Architecture with MicroProfile and Open Liberty](https://www.ibm.com/case-studies/blog/modernizing-software-architecture-with-microprofile-and-open-liberty); [Open Liberty in Action - Primeur’s data integration platform](https://openliberty.io/blog/2023/09/20/Primeur.html); [PowerM](https://www.ibm.com/case-studies/govt-dept-in-morocco); [Blue Cross Blue Shield of South Carolina](https://www.ibm.com/case-studies/bluecross-blueshield-of-south-carolina); [Redbridge](https://www.ibm.com/case-studies/redbridge); [FlowFactor](https://www.ibm.com/case-studies/flowfactor); [FlowFactor re InstantOn](https://www.ibm.com/new/announcements/ibm-websphere-liberty-announces-instanton-for-cloud-native-java); [Hera Spa](https://www.ibm.com/case-studies/hera-spa); [IDC report of dev efficiency with Liberty](https://www.ibm.com/account/reg/us-en/signup?formid=urx-52553); [Bernhardt](https://www.ibm.com/case-studies/bernhardt-furniture); [Alinma Bank](https://www.ibm.com/case-studies/alinma-bank-websphere-liberty); [Financial institution in Saudia Arabia](https://thechalkboards.com/websphere-liberty-and-the-value-of-websphere-hybrid-edition/); [Carey International](https://www.ibm.com/case-studies/carey-international); [Discover](https://www.ibm.com/think/insights/application-modernization-at-discover-the-need-to-modernize); [IBM CIO org](https://www.ibm.com/think/insights/ibm-cio-a-client-zero-to-application-modernization); [IBM CIO org 2](https://www.linkedin.com/pulse/modernizing-legacy-applications-kathryn-guarini/); [Canon Europe](https://www.ibm.com/case-studies/canoneuropevideo4); [GBM](https://www.ibm.com/case-studies/gbm);  | 
-| Training - developers | [Liberty Developer Essentials badge](https://www.credly.com/org/ibm/badge/liberty-developer-essentials) (free badge developers can earn through Credly); [IBM Certified Developer – Cloud Native Java with IBM Liberty](https://www.ibm.com/training/certification/ibm-certified-developer-cloud-native-java-with-ibm-liberty-2023-C9004800) (certification exam) |
-| Training - operations | [Liberty: Installation and Multi-Server Management](https://www.ibm.com/training/course/liberty-installation-and-multi-server-management-ZA191G) |
+| OSS libraries |[add resources here] |
 | Documentation | [Liberty docs (apply to Open Liberty and WebSphere Liberty](https://openliberty.io/docs/latest/overview.html); [WebSphere Liberty docs (for features only available in WebSphere Liberty)](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-where-find-liberty-documentation) |
 | What's new in Liberty? | [Open Liberty release blog posts](https://openliberty.io/guides/); [Quarterly webinars](https://community.ibm.com/community/user/groups/community-home/recent-community-events?communitykey=5c4ba155-561a-4794-9883-bb0c6164e14e); [Open Liberty LinkedIn page](https://www.linkedin.com/company/openlibertyio) |
 | Online forums | [WebSphere & Liberty TechXchange community](https://community.ibm.com/community/user/communities/community-home?CommunityKey=5c4ba155-561a-4794-9883-bb0c6164e14e); [WebSphere & Liberty Customer Advisory Board (CAB) TechXchange community](https://community.ibm.com/community/user/groups/community-home?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=groupdetails) |
