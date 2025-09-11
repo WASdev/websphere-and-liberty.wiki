@@ -5,11 +5,11 @@
 * [WebSphere Liberty built on Open Liberty](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) (WL docs)
 * Economics of Liberty (wip - see Mac and Seongwook)
 * Maybe needs an intro to Liberty from a tWAS perspective? (based on the articles below and knowledge of what a tWAS admin knows already)
-* Need article to give an overview of various target platforms for apps (eg MoRE (Liberty with tWAS operations), EASeJ (Liberty on SaaS), Liberty on VM, Liberty in containers, etc) and when to choose them. :large_orange_diamond:
+* Need article to give an overview of various target platforms for apps (eg MoRE (Liberty with tWAS operations), EASeJ (Liberty on SaaS), Liberty on VM, Liberty in containers, etc) and when to choose them.
   * [MoRE](https://www.ibm.com/docs/en/more) (docs)
   * [EASeJ](https://www.ibm.com/docs/en/ease) (docs)
   * [EAR](https://www.ibm.com/docs/en/ear) (docs)
-* Liberty downloads and licensing options and guidance :red_circle:
+* Liberty downloads and licensing options and guidance
 
 ## Why Liberty
 
@@ -44,8 +44,8 @@
 ## Liberty operations overview
 
 * [Liberty "demystified"](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal)
-  * Write up and publish. :red_circle:
-  * Create videos? (either clip from Alasdair's or create new) :large_orange_diamond:
+  * Write up and publish.
+  * Create videos? (either clip from Alasdair's or create new)
 
 Deployment options:
 
@@ -80,7 +80,7 @@ Deployment options:
 
 ## Architectural differences overview
 
-* Article/video needed? Based on sources: 🔶
+* Article/video needed? Based on sources:
   * [Liberty architecture](#liberty-architecture)
   * [Liberty operations](#liberty-operations)
   * [Liberty applications support](#liberty-application-support)
@@ -90,7 +90,7 @@ Deployment options:
 
 ## Operational differences overview
 
-* Article/video needed. Cover the following topics at a high level: :red_circle:
+* Article/video needed. Cover the following topics at a high level:
   * Administrative interfaces (admin console, wsadmin scripting) 
   * VM vs container deployment
   * Scaling
@@ -102,7 +102,7 @@ Deployment options:
 
 ## Application architecture differences overview
 
-* Article/video needed. Cover the following topics at a high level: 🔶 
+* Article/video needed. Cover the following topics at a high level:
   * Java SE versions
   * Java EE / Jakarta EE versions
   * Remote transaction propagation between remote EJBs
@@ -299,12 +299,3 @@ Each link is labelled to indicate its format:
 * _internal_: currently IBM-internal only
 * _wip_: work in progress
 
-# Icons
-
-Suggested priority of new material:
-
-:red_circle: Must create
-
-:large_orange_diamond: Should create
-
-:small_blue_diamond: Nice to have
