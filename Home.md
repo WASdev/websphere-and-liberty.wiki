@@ -148,6 +148,10 @@ See [Other resources](#other-resources) for more help.
   * eg migrate then update Java version, types of issues the migration report covers and what it doesn't, where to start when you receive the report)
 * Matrix of Liberty features with levels of other IBM products ([issue](https://github.com/WASdev/websphere-and-liberty/issues/17))
 
+
+
+
+
 # How to migrate operations to Liberty
 
 * What to do when, suggested sequence of steps ([issue](https://github.com/WASdev/websphere-and-liberty/issues/36))
@@ -165,7 +169,7 @@ See [Other resources](#other-resources) for more help.
 
 | Topic | Resources available (description, link, and type)| Sources of info to create missing resources |
 | --- | --- | --- |
-| Operations: Moving from Admin Console to Liberty admin center, EAseJ, MoRE, etc. |  | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal); [Liberty Admin Center](https://openliberty.io/docs/latest/admin-center.html); [WebSphere admin console](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-using-administrative-console); [wsadmin scripting](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-getting-started-wsadmin-scripting);|
+| Operations: Moving from Admin Console to Liberty admin center, EAseJ, MoRE, etc. | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/37)) | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal; [issue](https://github.com/WASdev/websphere-and-liberty/issues/20)); [Liberty Admin Center](https://openliberty.io/docs/latest/admin-center.html); [WebSphere admin console](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-using-administrative-console); [wsadmin scripting](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-getting-started-wsadmin-scripting);|
 | Operations: How to secure the server configuration on Liberty | [Security Configuration Hardening docs](https://openliberty.io/docs/latest/security-hardening.html) |  | 
 | Operations: How to do centralised management in Liberty | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) |
 | Operations: How to load-balance across Liberty servers | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) |
@@ -175,24 +179,23 @@ See [Other resources](#other-resources) for more help.
 | Operations: How to script deployments on Liberty|  [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal)|
 | Operations: How to do HTTP session persistence on Liberty | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) |
 | Operations: How to tune Liberty performance | [Threadpool tuning Liberty](https://openliberty.io/docs/latest/thread-pool-tuning.html); [Performance tuning Liberty](https://openliberty.io/docs/latest/performance-tuning.html); [Faster responses with HTTP response compression on Liberty](https://openliberty.io/blog/2020/04/22/http-response-compression.html); [Pre-populating database connections for better response times in the cloud](https://openliberty.io/blog/2020/09/09/pre-populating-db-connections.html); [Common performance tuning](https://publib.boulder.ibm.com/httpserv/cookbook/Recipes-WAS_Liberty_Recipes.html); [Some known migration issues mostly around performance](https://publib.boulder.ibm.com/httpserv/cookbook/Competition_and_Migration.html#Competition_and_Migration-WAS_Migration_Performance_Differences)(mostly tWAS to tWAS but some Java and Linux related points that would apply to going to Liberty on a newer Java); |
-| Operations: Liberty on z/OS | Consider enabling SMF 120 records: HTTP requests may be monitored with [SMF 120 subtype 11 records](https://www.ibm.com/docs/en/was-liberty/nd?topic=erllz-smf-type-120-subtype-11-version-2-version-3-record-mapping). These records are enabled by adding the [zosRequestLogging-1.0](https://www.ibm.com/docs/en/was-liberty/nd?topic=zos-enabling-request-logging-liberty) feature to the server configuration and enabling SMF to capture those records.
-Java batch jobs may be monitored with [SMF 120 subtype 12 records](https://www.ibm.com/docs/en/was-liberty/nd?topic=zos-smf-type-120-subtype-12-record-mapping). These records are enabled by adding the [batchSMFLogging-1.0](https://www.ibm.com/docs/en/was-liberty/nd?topic=liberty-enabling-java-batch-smf-logging-zos) feature to the server configuration and enabling SMF to capture those records. Consider WLM classification: [zosWlm-1.0](https://www.ibm.com/docs/en/was-liberty/nd?topic=zos-enabling-workload-management-liberty)
-Enable hardware cryptography for [Java 8](https://www.ibm.com/support/pages/node/6209109), [Java 11](https://www.ibm.com/support/pages/node/6840291), [Java 17](https://www.ibm.com/support/pages/node/6840291), or [Java 21](https://www.ibm.com/support/pages/node/6840291)|
-| Operations: How to run older programming models on Liberty | |
+| Operations: Liberty on z/OS | Consider enabling SMF 120 records: HTTP requests may be monitored with [SMF 120 subtype 11 records](https://www.ibm.com/docs/en/was-liberty/nd?topic=erllz-smf-type-120-subtype-11-version-2-version-3-record-mapping). These records are enabled by adding the [zosRequestLogging-1.0](https://www.ibm.com/docs/en/was-liberty/nd?topic=zos-enabling-request-logging-liberty) feature to the server configuration and enabling SMF to capture those records. Java batch jobs may be monitored with [SMF 120 subtype 12 records](https://www.ibm.com/docs/en/was-liberty/nd?topic=zos-smf-type-120-subtype-12-record-mapping). These records are enabled by adding the [batchSMFLogging-1.0](https://www.ibm.com/docs/en/was-liberty/nd?topic=liberty-enabling-java-batch-smf-logging-zos) feature to the server configuration and enabling SMF to capture those records. Consider WLM classification: [zosWlm-1.0](https://www.ibm.com/docs/en/was-liberty/nd?topic=zos-enabling-workload-management-liberty)
+Enable hardware cryptography | [Java 8](https://www.ibm.com/support/pages/node/6209109), [Java 11](https://www.ibm.com/support/pages/node/6840291), [Java 17](https://www.ibm.com/support/pages/node/6840291), or [Java 21](https://www.ibm.com/support/pages/node/6840291)| |
+| Operations: How to run older programming models on Liberty | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/38)) |
 | Operations: How to do high availability (HA) on Liberty | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) |
-| Operations: How to move to Liberty without going to the cloud | |
-| Operations: Can I use Liberty in exactly the same way as tWAS? | |
+| Operations: How to move to Liberty without going to the cloud | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/39)) |
+| Operations: Can I use Liberty in exactly the same way as tWAS? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/40)) |
 | Technical    | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) (covers deploying on VMs, centralised mgment, admin console, scripting, IBM HTTP Server config, HA support, performance, licences, TA/AMA, cost) |
-| Technical: Scaling, administration, clusters     | [add] |
-| How to optimize routing setup for HTTP routing (eg F5, NGINX, Apache mod_rewrite)? | |
-| How to design continuous integration builds with Liberty's Maven plugin? | |
-| Issues to look out for, differences between WebSphere and Liberty and how to handle them | (create post from Monica and Barbara's presentation) |
+| Technical: Scaling, administration, clusters     | [Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) for overview |
+| How to optimize routing setup for HTTP routing (eg F5, NGINX, Apache mod_rewrite)? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/41)) |
+| How to design continuous integration builds with Liberty's Maven plugin? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/42)) |
+| Issues to look out for, differences between WebSphere and Liberty and how to handle them | (create post from Monica and Barbara's presentation, [issue](https://github.com/WASdev/websphere-and-liberty/issues/43)) |
 | **Managing Deployment Scripts without WAS ND**    |[Alasdair's "demystified" presentation](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal) | 
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Deploying Liberty on VM’s (Collectives or HTTP Proxy)**  | [Kevin's lab](https://techzone.ibm.com/collection/64073133d59dc60018783816) (internal) |
-| Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **How to configure Hardware Security Module (HSM) on z/OS on IBM Java on Liberty**    |[add resources here] | 
-| Hands-on demos/labs | [Tech Zone demos, VMs, presentations](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to VMs](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to OCP](https://techzone.ibm.com/collection/liberty-container-deployment-with-cp4apps-on-openshift-pot) (internal) |
-| How to migrate clusters, in particular session management and failover logic? | |
-| How to update deployment pipelines for Liberty? | |
+| Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **How to configure Hardware Security Module (HSM) on z/OS on IBM Java on Liberty**    | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/44)) | 
+| Hands-on demos/labs | [Tech Zone demos, VMs, presentations](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to VMs](https://techzone.ibm.com/collection/64073133d59dc60018783816); [Liberty to OCP](https://techzone.ibm.com/collection/liberty-container-deployment-with-cp4apps-on-openshift-pot) (internal, [issue](https://github.com/WASdev/websphere-and-liberty/issues/24)) |
+| How to migrate clusters, in particular session management and failover logic? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/45)) |
+| How to update deployment pipelines for Liberty? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/46)) |
 
 
 # How to migrate applications to run on Liberty
