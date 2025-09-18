@@ -87,7 +87,7 @@ Deployment options:
 
 ## Operational differences overview
 
-* Article/video needed. Cover the following topics at a high level:
+* Overview of operational differences between WebSphere and Liberty ([issue](https://github.com/WASdev/websphere-and-liberty/issues/32)) Cover the following topics at a high level:
   * Administrative interfaces (admin console, wsadmin scripting) 
   * VM vs container deployment
   * Scaling
@@ -97,9 +97,9 @@ Deployment options:
 
 (Provide links out to detailed instructions in later sections.)
 
-## Application architecture differences overview
+## Application framework differences overview
 
-* Article/video needed. Cover the following topics at a high level:
+* Overview of application framework differences ([issue](https://github.com/WASdev/websphere-and-liberty/issues/33)) Cover the following topics at a high level:
   * Java SE versions
   * Java EE / Jakarta EE versions
   * Remote transaction propagation between remote EJBs
