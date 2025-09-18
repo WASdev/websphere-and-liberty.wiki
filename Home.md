@@ -7,7 +7,7 @@
   * [MoRE](https://www.ibm.com/docs/en/more) (docs)
   * [EASeJ](https://www.ibm.com/docs/en/ease) (docs)
   * [EAR](https://www.ibm.com/docs/en/ear) (docs)
-* Liberty downloads and licensing options and guidance (issue)
+* Liberty downloads and licensing options and guidance ([issue](https://github.com/WASdev/websphere-and-liberty/issues/29))
 
 ## Why Liberty
 
@@ -16,7 +16,7 @@
 * Operations:
   * [Effortless updates require a zero-migration policy](https://foojay.io/today/effortless-updates-zero-migration/) (article)
   * [Zero migration](https://openliberty.io/docs/latest/zero-migration-architecture.html) (OL docs)
-  * Grace's performance article based on Vijay's TechXchange talk (wip - see Laura)
+  * Grace's performance article based on Vijay's TechXchange talk ([issue](https://github.com/WASdev/websphere-and-liberty/issues/30))
 * Developers:
   * [Five Java Developer Must-Haves for Ultra-Fast Startup Solutions](https://dzone.com/articles/five-java-developer-must-haves-for-ultra-fast-star) (article)
   * [Java Virtual Threads: A Case Study](https://www.infoq.com/articles/java-virtual-threads-a-case-study/) (article)
@@ -77,7 +77,7 @@ Deployment options:
 
 ## Architectural differences overview
 
-* Article/video needed? Based on sources:
+* Overview of architectural differences between WebSphere and Liberty. (issue) Based on sources:
   * [Liberty architecture](#liberty-architecture)
   * [Liberty operations](#liberty-operations)
   * [Liberty applications support](#liberty-application-support)
