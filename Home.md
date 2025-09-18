@@ -213,24 +213,24 @@ What to do when, suggested sequence of steps
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Transaction management** |[add resources here] |
-| **Transaction Propagation between Remote EJB’s not supported**   | Laura is writing blog post. Will add when published. | 
+| **Transaction Propagation between Remote EJB’s not supported**   | Nearly published. ([issue](https://github.com/WASdev/websphere-and-liberty/issues/47))| 
 | How to migrate SOAP endpoints using JAX-RPC? | [Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
-| How to migrate authentication using DatabaseServerLoginModule? | |
-| How to validate migrated Filenet connections? | |
-| How to migrate WebSphere SIBus JMS messaging? | |
-| How to migrate hardcoded `InitialContext` or `java:global` lookups? | See [[InitialContext and java:global lookups]] |
-| How to migrate legacy Spring and Hibernate frameworks that don't support Java 17? Are there common pitfalls? | |
-| What are the differences in WAR structure and classloader locations between tWAS and Liberty? | |
-| Does it matter if some apps use javax and others use jakarta? Is it necessary to migrate fully to Jakarta 10? | |
-| How to validate integrations after migration? | |
-| How to manage third-party dependencies (JARs) in Liberty? | |
-| How to transition existing dashboards and alerts from WebSphere and other inputs to Liberty's JSON logging, MicroProfile Metrics, and OpenTelemetry? | |
-| How to migrate certificates from WebSphere to Liberty's TLS setups for keyStore and SSL? | |
-| How to transition WARs/EARs to Liberty? | |
-| How to configure AD, LDAP, SPNEGO, SAML, OIDC on Liberty? | |
-| Any compatibility issues to watch for moving from Java 8 (Oracle or IBM) to Java 17 (OpenJDK distributions)? | |
-| How to automate JAX-RPC source code migration | [20250109 CAB session - Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
-| How to run Spring Boot apps on Liberty | [How to Containerize Your Spring Boot Application for Rapid Startup (DZone.com)](https://dzone.com/articles/containerize-spring-boot-app-for-rapid-startup); [Running a Spring Boot 3.x application WAR file on Liberty](https://openliberty.io/blog/2024/05/01/spring-boot-3.html); [all Spring Boot blog posts on openliberty.io](https://openliberty.io/blog/?search=spring); missing: "a complete demo/guide that connects our three flagship enterprise products (WebSphere, DB2, MQ) with a spring boot application using Liberty InstantOn to scale to zero on OpenShift and then also show how Semeru cloud compiler can be enabled with Liberty operators to reduce rampup time even more efficiently."; [Spring Boot performance](https://ibm-cloud.slack.com/archives/C30NGTBFS/p1753465423611499) (internal) |
+| How to migrate authentication using DatabaseServerLoginModule? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/48)) |
+| How to validate migrated Filenet connections? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/49)) |
+| How to migrate WebSphere SIBus JMS messaging? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/50)) |
+| How to migrate hardcoded `InitialContext` or `java:global` lookups? | See [[InitialContext and java:global lookups]] ([issue](https://github.com/WASdev/websphere-and-liberty/issues/51)) |
+| How to migrate legacy Spring and Hibernate frameworks that don't support Java 17? Are there common pitfalls? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/52)) |
+| What are the differences in WAR structure and classloader locations between tWAS and Liberty? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/53)) |
+| Does it matter if some apps use javax and others use jakarta? Is it necessary to migrate fully to Jakarta 10? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/54)) |
+| How to validate integrations after migration? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/55)) |
+| How to manage third-party dependencies (JARs) in Liberty? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/56)) |
+| How to transition existing dashboards and alerts from WebSphere and other inputs to Liberty's JSON logging, MicroProfile Metrics, and OpenTelemetry? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/56)) |
+| How to migrate certificates from WebSphere to Liberty's TLS setups for keyStore and SSL? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/58)) |
+| How to transition WARs/EARs to Liberty? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/60)) |
+| How to configure AD, LDAP, SPNEGO, SAML, OIDC on Liberty? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/61)) |
+| Any compatibility issues to watch for moving from Java 8 (Oracle or IBM) to Java 17 (OpenJDK distributions)? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/62)) |
+| How to automate JAX-RPC source code migration | [20250109 CAB session - Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video) |
+| How to run Spring Boot apps on Liberty | [How to Containerize Your Spring Boot Application for Rapid Startup (DZone.com)](https://dzone.com/articles/containerize-spring-boot-app-for-rapid-startup); [Running a Spring Boot 3.x application WAR file on Liberty](https://openliberty.io/blog/2024/05/01/spring-boot-3.html); [all Spring Boot blog posts on openliberty.io](https://openliberty.io/blog/?search=spring); missing: "a complete demo/guide that connects our three flagship enterprise products (WebSphere, DB2, MQ) with a spring boot application using Liberty InstantOn to scale to zero on OpenShift and then also show how Semeru cloud compiler can be enabled with Liberty operators to reduce rampup time even more efficiently."; [Spring Boot performance](https://ibm-cloud.slack.com/archives/C30NGTBFS/p1753465423611499) (internal; [issue](https://github.com/WASdev/websphere-and-liberty/issues/63)) |
 
 # Client case studies
 
