@@ -77,7 +77,7 @@ Deployment options:
 
 ## Architectural differences overview
 
-* Overview of architectural differences between WebSphere and Liberty. (issue) Based on sources:
+* Overview of architectural differences between WebSphere and Liberty. ([issue](https://github.com/WASdev/websphere-and-liberty/issues/31)) Based on sources:
   * [Liberty architecture](#liberty-architecture)
   * [Liberty operations](#liberty-operations)
   * [Liberty applications support](#liberty-application-support)
