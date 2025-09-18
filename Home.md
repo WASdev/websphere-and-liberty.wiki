@@ -137,34 +137,28 @@ See [Other resources](#other-resources) for more help.
 * [Migrating WebSphere Traditional Versions](https://www.ibm.com/support/pages/websphere-migration-knowledge-collection-migrating-websphere-traditional-versions) (needs reviewing/updating)
 * [Migrating to Liberty](https://www.ibm.com/support/pages/node/318851) (needs reviewing/updating)
 * [Migration info in WebSphere docs](https://www.ibm.com/docs/en/was-liberty/base?topic=migrating-applications-liberty) (docs)
-* Scanning estate and choosing an application for migration, create migration plan
-* Follow migration plan in AMA (show examples or what it provides); "I've got the AMA bundle, what do I do with it?" 
+* Scanning estate and choosing an application for migration, create migration plan ([issue](https://github.com/WASdev/websphere-and-liberty/issues/34))
+* Follow migration plan in AMA (show examples or what it provides); "I've got the AMA bundle, what do I do with it?" ([issue](https://github.com/WASdev/websphere-and-liberty/issues/35))
 * AMA, Dev Tools, WCA4J...
   * [Application Modernization Accelerator](https://www.ibm.com/docs/en/ama) (docs)
   * [AMA update and demo (Application Modernization Accelerator)](https://community.ibm.com/community/user/viewdocument/ama-update-and-demo-application-mo?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
   * Dev Tools
   * WCA4J
-* Hint to “issues to look out for”
+* Recommended order of steps and what to look out for ([issue](https://github.com/WASdev/websphere-and-liberty/issues/36))
+  * eg migrate then update Java version, types of issues the migration report covers and what it doesn't, where to start when you receive the report)
 * Matrix of Liberty features with levels of other IBM products ([issue](https://github.com/WASdev/websphere-and-liberty/issues/17))
-
-| Topic | Resources available (description, link, and type)| Sources of info to create missing resources |
-| --- | --- | --- |
-| Planning migration - **Tips: sequence and “how” for known cases**  |[add resources here] |
-| Planning migration -  Tips: sequence and “how” for known cases - **Migrate and then update Java version** |[add resources here] |
-| Planning migration -  Tips: sequence and “how” for known cases - **Types of issues the report covers and doesn't cover** |[add resources here] |
-| Planning migration -  Tips: sequence and “how” for known cases - **Where to start when you receive the report** |[add resources here] |
 
 # How to migrate operations to Liberty
 
-What to do when, suggested sequence of steps
+* What to do when, suggested sequence of steps ([issue](https://github.com/WASdev/websphere-and-liberty/issues/36))
 
 * Getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers)
 * Best practices for setting up operations for Liberty when coming from a tWAS operational environment ([issue](https://github.com/WASdev/websphere-and-liberty/issues/18))
 * Liberty on VMs
-  * KevinP's labs (internal)
+  * KevinP's labs (internal; [issue](https://github.com/WASdev/websphere-and-liberty/issues/24))
 * Liberty in containers
-  * [Best practices running Liberty in containers (Kevin G talk)](https://ibm.box.com/s/s95184uv9uym2wdunz699ajsof2xh8vr) (internal)
-  * KevinP's labs (internal)
+  * [Best practices running Liberty in containers (Kevin G talk)](https://ibm.box.com/s/s95184uv9uym2wdunz699ajsof2xh8vr) (internal; [issue](https://github.com/WASdev/websphere-and-liberty/issues/25))
+  * KevinP's labs (internal; [issue](https://github.com/WASdev/websphere-and-liberty/issues/24))
   * [cloud deployment guides](https://openliberty.io/guides/#cloud_deployment) (OL guides)
   * [Kubernetes guides](https://openliberty.io/guides/#kubernetes) (OL guides)
   * [Running WebSphere Liberty in a container](https://www.ibm.com/docs/en/was-liberty/base?topic=running-websphere-liberty-in-container) (WL docs)
