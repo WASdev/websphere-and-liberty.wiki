@@ -1,15 +1,13 @@
-
-
 # Liberty overview
 
 * [WebSphere Liberty built on Open Liberty](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) (WL docs)
-* Economics of Liberty (wip - see Mac and Seongwook)
-* Maybe needs an intro to Liberty from a tWAS perspective? (based on the articles below and knowledge of what a tWAS admin knows already)
-* Need article to give an overview of various target platforms for apps (eg MoRE (Liberty with tWAS operations), EASeJ (Liberty on SaaS), Liberty on VM, Liberty in containers, etc) and when to choose them.
+* Economics of Liberty ([issue](https://github.com/WASdev/websphere-and-liberty/issues/26))
+* Intro to Liberty from a tWAS perspective ([issue](https://github.com/WASdev/websphere-and-liberty/issues/27))
+* Overview of various target platforms for apps and when to choose them (eg MoRE (Liberty with tWAS operations), EASeJ (Liberty on SaaS), Liberty on VM, Liberty in containers, etc) ([issue](https://github.com/WASdev/websphere-and-liberty/issues/28))
   * [MoRE](https://www.ibm.com/docs/en/more) (docs)
   * [EASeJ](https://www.ibm.com/docs/en/ease) (docs)
   * [EAR](https://www.ibm.com/docs/en/ear) (docs)
-* Liberty downloads and licensing options and guidance
+* Liberty downloads and licensing options and guidance (issue)
 
 ## Why Liberty
 
@@ -31,7 +29,6 @@
   * [Liberty Tools in IntelliJ IDE (Foojay.io)](https://foojay.io/today/effective-cloud-native-java-app-development-with-open-liberty-in-intellij-idea/) (article)
   * [Developer Deep Dive of Liberty Tools for IntelliJ IDEA](https://youtu.be/O-dN3yHSPdQ?si=3vB7YTgNlmlpDu2f) (video)
   * [Liberty developer guides](https://openliberty.io/guides/) (OL guides)
-
 
 ## Liberty architecture overview
 
@@ -135,6 +132,7 @@ See [Other resources](#other-resources) for more help.
 * [Tour of App Mod Playbook](https://www.youtube.com/watch?v=iyLrL-S0UjM) (video)
 * [Getting started with application modernization](https://developer.ibm.com/learningpaths/get-started-application-modernization/) (IBM Developer; needs updating)
 * [Modernizing applications to use WebSphere Liberty](https://developer.ibm.com/learningpaths/app-mod-liberty/) (IBM Developer; needs updating)
+* Tools to help you migrate to Liberty ([issue](https://github.com/WASdev/websphere-and-liberty/issues/9))
 * [WebSphere Migration Knowledge Collection](https://www.ibm.com/support/pages/node/318851) (needs reviewing)
 * [Migrating WebSphere Traditional Versions](https://www.ibm.com/support/pages/websphere-migration-knowledge-collection-migrating-websphere-traditional-versions) (needs reviewing/updating)
 * [Migrating to Liberty](https://www.ibm.com/support/pages/node/318851) (needs reviewing/updating)
@@ -146,7 +144,8 @@ See [Other resources](#other-resources) for more help.
   * [AMA update and demo (Application Modernization Accelerator)](https://community.ibm.com/community/user/viewdocument/ama-update-and-demo-application-mo?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
   * Dev Tools
   * WCA4J
-* Hint to “issues to look out for” 
+* Hint to “issues to look out for”
+* Matrix of Liberty features with levels of other IBM products ([issue](https://github.com/WASdev/websphere-and-liberty/issues/17))
 
 | Topic | Resources available (description, link, and type)| Sources of info to create missing resources |
 | --- | --- | --- |
@@ -160,6 +159,7 @@ See [Other resources](#other-resources) for more help.
 What to do when, suggested sequence of steps
 
 * Getting Liberty and deployment solutions (MoRE, EAR, EASeJ, Liberty on containers)
+* Best practices for setting up operations for Liberty when coming from a tWAS operational environment ([issue](https://github.com/WASdev/websphere-and-liberty/issues/18))
 * Liberty on VMs
   * KevinP's labs (internal)
 * Liberty in containers
