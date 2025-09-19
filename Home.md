@@ -222,7 +222,7 @@ What to do when, suggested sequence of steps
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Transaction management** |[add resources here] |
-| **Transaction Propagation between Remote EJB’s not supported**   | Nearly published. ([issue](https://github.com/WASdev/websphere-and-liberty/issues/47))| 
+| **Transaction Propagation between Remote EJB’s not supported**   | [Transaction propagation on Liberty](https://community.ibm.com/community/user/blogs/laura-cowen1/2025/09/12/transaction-propagation-on-liberty) | 
 | How to migrate SOAP endpoints using JAX-RPC? | [Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
 | How to migrate authentication using DatabaseServerLoginModule? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/48)) |
 | How to validate migrated Filenet connections? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/49)) |
