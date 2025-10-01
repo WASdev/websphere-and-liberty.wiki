@@ -6,6 +6,8 @@ For more info about the wiki aims and how to contribute, see the [README](https:
 
 To search for information, use your browser's search in page feature (CTRL+F).
 
+If there is something missing from the wiki, or you have information that would answer a question on the wiki, please [raise an issue](https://github.com/WASdev/websphere-and-liberty/issues/new).
+
 
 # Liberty overview
 
