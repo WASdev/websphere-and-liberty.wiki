@@ -41,7 +41,7 @@ If there is something missing from the wiki, or you have information that would 
   * [Developer Deep Dive of Liberty Tools for IntelliJ IDEA](https://youtu.be/O-dN3yHSPdQ?si=3vB7YTgNlmlpDu2f) (video)
   * [Liberty developer guides](https://openliberty.io/guides/) (OL guides)
 
-## Liberty architecture overview
+## Liberty architecture
 
 * [Liberty capabilities (programming models and services) are organized into modular features](https://openliberty.io/docs/latest/reference/feature/feature-overview.html) (OL docs)
 * [Liberty server configuration overview](https://openliberty.io/docs/latest/reference/config/server-configuration-overview.html) (OL docs)
@@ -65,7 +65,7 @@ Deployment options:
   * [Cost-effective options for Java modernization](https://community.ibm.com/community/user/viewdocument/ear-and-ama-cost-effective-options?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
 
 
-## Liberty application support overview
+## Liberty application support
 
 * [WebSphere Liberty and Open Liberty table of features](https://ibm.ent.box.com/file/257278582790?v=LibertyPeriodicTable) (slides)
 * [MicroProfile](https://openliberty.io/docs/latest/microprofile.html) (OL docs)
