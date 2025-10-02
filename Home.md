@@ -49,7 +49,7 @@ If there is something missing from the wiki, or you have information that would 
 * [Liberty architecture overview](https://www.ibm.com/docs/en/was-liberty/base?topic=overview-architecture) (WL docs)
 * [Liberty architecture overview, p8-20](https://www.redbooks.ibm.com/redbooks/pdfs/sg248170.pdf) (RB Liberty admin)
 
-## Liberty operations overview
+## Liberty operations
 
 * [Liberty "demystified"](https://ibm.box.com/s/j73mi4fa9yv58vsdp3dyywehd9z72028) (internal)
   * Write up and publish.
