@@ -159,14 +159,14 @@ See [Other resources](#other-resources) for more help.
   * eg migrate then update Java version, types of issues the migration report covers and what it doesn't, where to start when you receive the report)
 * Matrix of Liberty features with levels of other IBM products ([issue](https://github.com/WASdev/websphere-and-liberty/issues/17))
 * Questions to answer:
-** Where is this runtime available?
-** Will this deployment solution help us save costs?
-** Do we want to manage the app ourselves?
-** What should our modernization strategy be?
-** What are my options if our resources and expertise are limited?
-** What options have Federal Certification?
-** What options are most secure?
-** What are my options for having maximum control over sensitive information?
+  * Where is this runtime available?
+  * Will this deployment solution help us save costs?
+  * Do we want to manage the app ourselves?
+  * What should our modernization strategy be?
+  * What are my options if our resources and expertise are limited?
+  * What options have Federal Certification?
+  * What options are most secure?
+  * What are my options for having maximum control over sensitive information?
 
 
 
