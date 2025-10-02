@@ -11,6 +11,18 @@ If there is something missing from the wiki, or you have information that would 
 
 # Liberty overview
 
+* Client questions to answer:
+  * I need to move this app. What are my options?
+  * What is Liberty?
+  * What are the costs of Liberty?
+  * Do we own Liberty as a tWAS customer?
+  * Can I run my apps on Liberty?
+  * What's MoRE? EaseJ?
+* Implied questions to answer too:
+  * Which option is best for centralized management?
+  * What option is best if I want a console?
+  * How does my role change after we move to Liberty? (admins)
+
 * [WebSphere Liberty built on Open Liberty](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) (WL docs)
 * Economics of Liberty ([issue](https://github.com/WASdev/websphere-and-liberty/issues/26))
 * Intro to Liberty from a tWAS perspective ([issue](https://github.com/WASdev/websphere-and-liberty/issues/27))
@@ -84,6 +96,15 @@ Deployment options:
 
 # Differences between Liberty and WebSphere
 
+* Client questions to answer:
+  * How difficult will this migration be?
+  * How to use Liberty?
+  * If I want things to remain the same as much as possible to decrease app changes, what should I move to?
+  * How different is Liberty/MoRE/EaseJ from WebSphere?**
+* Implied questions to answer too:
+  * Which option is best for centralized management?
+
+
 (LC: Ultimately, I think this would be more useful to be framed in terms of goals, as "I do it this way on WebSphere; how should I do it on Liberty?", rather than highlighting the differences.)
 
 ## Architectural differences
@@ -115,10 +136,14 @@ Deployment options:
   * Java EE / Jakarta EE versions
   * Remote transaction propagation between remote EJBs
   * ? Other things likely to be flagged by binary scanner?
+  * Spring and Spring Boot on Liberty
 
 (Provide links out to detailed instructions in later sections.)
 
 # Getting to know Liberty
+
+* Questions to answer:
+  * What skills do I need for the new solution? (eg cloud native)
 
 While tWAS applications are largely compatible with running on Liberty, Liberty is not identical to tWAS. Before you start to migrate a tWAS application to run on Liberty, it is worth becoming familiar with writing and running apps on Liberty. WebSphere Liberty is built on Open Liberty; apart from [a small number of additional capabilities in WebSphere Liberty](https://www.ibm.com/docs/en/was-liberty/nd?topic=liberty-overview), the WebSphere Liberty and Open Liberty runtimes are the same.
 
@@ -150,6 +175,44 @@ See [Other resources](#other-resources) for more help.
 * [Migration info in WebSphere docs](https://www.ibm.com/docs/en/was-liberty/base?topic=migrating-applications-liberty) (docs)
 * Scanning estate and choosing an application for migration, create migration plan ([issue](https://github.com/WASdev/websphere-and-liberty/issues/34))
 * Follow migration plan in AMA (show examples or what it provides); "I've got the AMA bundle, what do I do with it?" ([issue](https://github.com/WASdev/websphere-and-liberty/issues/35))
+* Client questions to answer:
+  * What should I know before I start?
+  * What are the steps?
+  * What help do you provide in those steps?
+  * How long will the scan take?
+  * I have an idea where to deploy but I wouldn't mind learning more to make sure I'm saving costs and resources
+  * How is Liberty different that I have to make these changes?
+  * Which issues should I address first, second, third?
+  * What are the recommended steps to migrate?
+  * (How do I get more help?)
+  * After importing report into IDE, what can IBM fix and not fix?
+  * Will you have an auto-recipe for X soon?
+  * How much time will this take?
+  * What issues aren't covered?
+  * Where do I start with this complex app so I don't break it?
+  * ((get passwords from admin))
+  * What tools should developers use?
+  * Where do I download Liberty? (downloaded the wrong one)
+  * How can I track developer migration progress?
+  * What do I do about transaction management?
+  * (how to debug)
+  * I'm stuck. What should I do? (cannot resolve issues from report)
+  * Why didn't the report cover this issue?
+  * What's up with the multiple XML files?
+  * How to read the report (look at code in one window and report in another)
+* Implied questions to answer too:
+  * Who else should I give access to?
+  * Can I share information?
+  * Which tools do they need?
+  * How much does the scan cover? Can I control it?
+  * Are you showing all possible issues? Are there any missing? (in the visualisation)
+  * what's the variability in time estimation and contributing factors?
+  * Where are we getting our information from? What could be missing?
+  * Which app should I start with?
+  * What else should I do after the scan? (like, get workstation set up in IDE)
+  * How should I handle dependencies?
+
+
 * AMA, Dev Tools, WCA4J...
   * [Application Modernization Accelerator](https://www.ibm.com/docs/en/ama) (docs)
   * [AMA update and demo (Application Modernization Accelerator)](https://community.ibm.com/community/user/viewdocument/ama-update-and-demo-application-mo?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
@@ -158,16 +221,15 @@ See [Other resources](#other-resources) for more help.
 * Recommended order of steps and what to look out for ([issue](https://github.com/WASdev/websphere-and-liberty/issues/36))
   * eg migrate then update Java version, types of issues the migration report covers and what it doesn't, where to start when you receive the report)
 * Matrix of Liberty features with levels of other IBM products ([issue](https://github.com/WASdev/websphere-and-liberty/issues/17))
-* Questions to answer:
+* Client questions to answer:
   * Where is this runtime available?
-  * Will this deployment solution help us save costs?
+  * Will this deployment solution help us save costs?**
   * Do we want to manage the app ourselves?
   * What should our modernization strategy be?
   * What are my options if our resources and expertise are limited?
   * What options have Federal Certification?
   * What options are most secure?
   * What are my options for having maximum control over sensitive information?
-
 
 
 
