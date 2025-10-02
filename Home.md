@@ -82,11 +82,11 @@ Deployment options:
 
 * [Liberty Tools for IDEs](https://openliberty.io/docs/latest/develop-liberty-tools.html) (OL docs)
 
-# Overview of differences between Liberty and WebSphere
+# Differences between Liberty and WebSphere
 
 (LC: Ultimately, I think this would be more useful to be framed in terms of goals, as "I do it this way on WebSphere; how should I do it on Liberty?", rather than highlighting the differences.)
 
-## Architectural differences overview
+## Architectural differences
 
 * Overview of architectural differences between WebSphere and Liberty. ([issue](https://github.com/WASdev/websphere-and-liberty/issues/31)) Based on sources:
   * [Liberty architecture](#liberty-architecture)
@@ -96,7 +96,7 @@ Deployment options:
   * [WebSphere architecture (admin redbook p3-28)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248056.pdf)
   * [WebSphere architecture (migration redbook p8-17)](https://www.redbooks.ibm.com/redbooks/pdfs/sg248048.pdf)
 
-## Operational differences overview
+## Operational differences
 
 * Overview of operational differences between WebSphere and Liberty ([issue](https://github.com/WASdev/websphere-and-liberty/issues/32)) Cover the following topics at a high level:
   * Administrative interfaces (admin console, wsadmin scripting) 
@@ -108,7 +108,7 @@ Deployment options:
 
 (Provide links out to detailed instructions in later sections.)
 
-## Application framework differences overview
+## Application framework differences
 
 * Overview of application framework differences ([issue](https://github.com/WASdev/websphere-and-liberty/issues/33)) Cover the following topics at a high level:
   * Java SE versions
