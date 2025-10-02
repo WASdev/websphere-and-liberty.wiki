@@ -65,7 +65,7 @@ Deployment options:
   * [Cost-effective options for Java modernization](https://community.ibm.com/community/user/viewdocument/ear-and-ama-cost-effective-options?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
 
 
-## Liberty application support
+## Liberty application frameworks
 
 * [WebSphere Liberty and Open Liberty table of features](https://ibm.ent.box.com/file/257278582790?v=LibertyPeriodicTable) (slides)
 * [MicroProfile](https://openliberty.io/docs/latest/microprofile.html) (OL docs)
