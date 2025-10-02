@@ -11,7 +11,7 @@ If there is something missing from the wiki, or you have information that would 
 
 # Liberty overview
 
-* Client questions to answer:
+* User questions to answer:
   * I need to move this app. What are my options?
   * What is Liberty?
   * What are the costs of Liberty?
@@ -96,7 +96,7 @@ Deployment options:
 
 # Differences between Liberty and WebSphere
 
-* Client questions to answer:
+* User questions to answer:
   * How difficult will this migration be?
   * How to use Liberty?
   * If I want things to remain the same as much as possible to decrease app changes, what should I move to?
@@ -175,7 +175,7 @@ See [Other resources](#other-resources) for more help.
 * [Migration info in WebSphere docs](https://www.ibm.com/docs/en/was-liberty/base?topic=migrating-applications-liberty) (docs)
 * Scanning estate and choosing an application for migration, create migration plan ([issue](https://github.com/WASdev/websphere-and-liberty/issues/34))
 * Follow migration plan in AMA (show examples or what it provides); "I've got the AMA bundle, what do I do with it?" ([issue](https://github.com/WASdev/websphere-and-liberty/issues/35))
-* Client questions to answer:
+* User questions to answer:
   * What should I know before I start?
   * What are the steps?
   * What help do you provide in those steps?
@@ -221,7 +221,7 @@ See [Other resources](#other-resources) for more help.
 * Recommended order of steps and what to look out for ([issue](https://github.com/WASdev/websphere-and-liberty/issues/36))
   * eg migrate then update Java version, types of issues the migration report covers and what it doesn't, where to start when you receive the report)
 * Matrix of Liberty features with levels of other IBM products ([issue](https://github.com/WASdev/websphere-and-liberty/issues/17))
-* Client questions to answer:
+* User questions to answer:
   * Where is this runtime available?
   * Will this deployment solution help us save costs?**
   * Do we want to manage the app ourselves?
