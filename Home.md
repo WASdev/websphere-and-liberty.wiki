@@ -11,6 +11,15 @@ If there is something missing from the wiki, or you have information that would 
 
 # Liberty overview
 
+* [WebSphere Liberty built on Open Liberty](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) (WL docs)
+* Economics of Liberty ([issue](https://github.com/WASdev/websphere-and-liberty/issues/26))
+* Intro to Liberty from a tWAS perspective ([issue](https://github.com/WASdev/websphere-and-liberty/issues/27))
+* Overview of various target platforms for apps and when to choose them (eg MoRE (Liberty with tWAS operations), EASeJ (Liberty on SaaS), Liberty on VM, Liberty in containers, etc) ([issue](https://github.com/WASdev/websphere-and-liberty/issues/28))
+  * [MoRE](https://www.ibm.com/docs/en/more) (docs)
+  * [EASeJ](https://www.ibm.com/docs/en/ease) (docs)
+  * [EAR](https://www.ibm.com/docs/en/ear) (docs)
+* Liberty downloads and licensing options and guidance ([issue](https://github.com/WASdev/websphere-and-liberty/issues/29))
+
 * User questions to answer:
   * I need to move this app. What are my options?
   * What is Liberty?
@@ -22,15 +31,6 @@ If there is something missing from the wiki, or you have information that would 
   * Which option is best for centralized management?
   * What option is best if I want a console?
   * How does my role change after we move to Liberty? (admins)
-
-* [WebSphere Liberty built on Open Liberty](https://www.ibm.com/docs/en/was-liberty/base?topic=liberty-overview) (WL docs)
-* Economics of Liberty ([issue](https://github.com/WASdev/websphere-and-liberty/issues/26))
-* Intro to Liberty from a tWAS perspective ([issue](https://github.com/WASdev/websphere-and-liberty/issues/27))
-* Overview of various target platforms for apps and when to choose them (eg MoRE (Liberty with tWAS operations), EASeJ (Liberty on SaaS), Liberty on VM, Liberty in containers, etc) ([issue](https://github.com/WASdev/websphere-and-liberty/issues/28))
-  * [MoRE](https://www.ibm.com/docs/en/more) (docs)
-  * [EASeJ](https://www.ibm.com/docs/en/ease) (docs)
-  * [EAR](https://www.ibm.com/docs/en/ear) (docs)
-* Liberty downloads and licensing options and guidance ([issue](https://github.com/WASdev/websphere-and-liberty/issues/29))
 
 ## Why Liberty
 
