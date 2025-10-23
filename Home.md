@@ -242,7 +242,10 @@ See [Other resources](#other-resources) for more help.
 * Liberty on VMs
   * KevinP's labs (internal; [issue](https://github.com/WASdev/websphere-and-liberty/issues/24))
 * Liberty in containers
-  * [Best practices running Liberty in containers (Kevin G talk)](https://ibm.box.com/s/s95184uv9uym2wdunz699ajsof2xh8vr) (internal; [issue](https://github.com/WASdev/websphere-and-liberty/issues/25))
+  * Best practices running Liberty in containers by Kevin Grigorenko
+    * [Part 1](https://community.ibm.com/HigherLogic/System/DownloadDocumentFile.ashx?DocumentFileKey=7371c543-07b2-570d-337d-abb4242c3146) (video)
+
+    * [Part 2](https://community.ibm.com/HigherLogic/System/DownloadDocumentFile.ashx?DocumentFileKey=0ff5d60b-1f7a-59db-8e8c-9549004e13b7) (video)
   * KevinP's labs (internal; [issue](https://github.com/WASdev/websphere-and-liberty/issues/24))
   * [cloud deployment guides](https://openliberty.io/guides/#cloud_deployment) (OL guides)
   * [Kubernetes guides](https://openliberty.io/guides/#kubernetes) (OL guides)
