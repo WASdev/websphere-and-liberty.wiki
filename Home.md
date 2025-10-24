@@ -252,7 +252,7 @@ See [Other resources](#other-resources) for more help.
 | Topic | Resources available (description, link, and type)| Sources of info to create missing resources |
 | --- | --- | --- |
 | Operations: Moving from Admin Console to Liberty admin center, EAseJ, MoRE, etc. | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/37)) | [Demystifying Liberty for WebSphere administrators: Myth #3](https://developer.ibm.com/articles/demystifying-liberty-websphere-admins/#myth-3-liberty-doesn-t-have-an-admin-console6) (article with embedded videos); [Liberty Admin Center](https://openliberty.io/docs/latest/admin-center.html); [WebSphere admin console](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-using-administrative-console); [wsadmin scripting](https://www.ibm.com/docs/en/was/9.0.5?topic=clients-getting-started-wsadmin-scripting);|
-| Operations: How to secure the server configuration on Liberty | [Security Configuration Hardening docs](https://openliberty.io/docs/latest/security-hardening.html) |  | 
+| Operations: How to secure the server configuration on Liberty | [Security Configuration Hardening docs](https://openliberty.io/docs/latest/security-hardening.html) (docs) |  | 
 | Operations: How to do centralised management in Liberty | [Demystifying Liberty for WebSphere administrators: Myth #2](https://developer.ibm.com/articles/demystifying-liberty-websphere-admins/#myth-2-liberty-does-not-have-centralized-management4) (article with embedded videos) |
 | Operations: How to load-balance across Liberty servers | [Demystifying Liberty for WebSphere administrators: Myth #5](https://developer.ibm.com/articles/demystifying-liberty-websphere-admins/#myth-5-it-is-very-hard-to-configure-liberty-with-ibm-http-server10) (article with embedded videos) |
 | Operations: How to manage plugin config of dynamic routing in Liberty | [Demystifying Liberty for WebSphere administrators: Myth #5](https://developer.ibm.com/articles/demystifying-liberty-websphere-admins/#myth-5-it-is-very-hard-to-configure-liberty-with-ibm-http-server10) (article with embedded videos) |
@@ -294,8 +294,8 @@ What to do when, suggested sequence of steps
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Transaction management** |[add resources here] |
-| **Transaction Propagation between Remote EJB’s not supported**   | [Transaction propagation on Liberty](https://community.ibm.com/community/user/blogs/laura-cowen1/2025/09/12/transaction-propagation-on-liberty) | 
-| How to migrate SOAP endpoints using JAX-RPC? | [Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) |
+| **Transaction Propagation between Remote EJB’s not supported**   | [Transaction propagation on Liberty](https://community.ibm.com/community/user/blogs/laura-cowen1/2025/09/12/transaction-propagation-on-liberty) (article) | 
+| How to migrate SOAP endpoints using JAX-RPC? | [Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video) |
 | How to migrate authentication using DatabaseServerLoginModule? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/48)) |
 | How to validate migrated Filenet connections? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/49)) |
 | How to migrate WebSphere SIBus JMS messaging? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/50)) |
