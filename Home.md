@@ -166,13 +166,30 @@ See [Other resources](#other-resources) for more help.
 * [Tour of App Mod Playbook](https://www.youtube.com/watch?v=iyLrL-S0UjM) (video)
 * [Getting started with application modernization](https://developer.ibm.com/learningpaths/get-started-application-modernization/) (IBM Developer; needs updating)
 * [Modernizing applications to use WebSphere Liberty](https://developer.ibm.com/learningpaths/app-mod-liberty/) (IBM Developer; needs updating)
-* Tools to help you migrate to Liberty ([issue](https://github.com/WASdev/websphere-and-liberty/issues/9))
 * [WebSphere Migration Knowledge Collection](https://www.ibm.com/support/pages/node/318851) (needs reviewing)
 * [Migrating WebSphere Traditional Versions](https://www.ibm.com/support/pages/websphere-migration-knowledge-collection-migrating-websphere-traditional-versions) (needs reviewing/updating)
 * [Migrating to Liberty](https://www.ibm.com/support/pages/node/318851) (needs reviewing/updating)
 * [Migration info in WebSphere docs](https://www.ibm.com/docs/en/was-liberty/base?topic=migrating-applications-liberty) (docs)
 * Scanning estate and choosing an application for migration, create migration plan ([issue](https://github.com/WASdev/websphere-and-liberty/issues/34))
 * Follow migration plan in AMA (show examples or what it provides); "I've got the AMA bundle, what do I do with it?" ([issue](https://github.com/WASdev/websphere-and-liberty/issues/35))
+* Tools to help you migrate to Liberty ([issue](https://github.com/WASdev/websphere-and-liberty/issues/9))
+![Diagram showing the tools.](https://github.com/user-attachments/assets/59e63e66-fa22-4a8b-b3e7-a05788aa4187)
+  * Modernization tools
+    * Application Modernization Accelerator
+      * [Application Modernization Accelerator documentation](https://www.ibm.com/docs/en/ama) (docs)
+    * [AMA update and demo (Application Modernization Accelerator)](https://community.ibm.com/community/user/viewdocument/ama-update-and-demo-application-mo?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
+  * Developer tools
+    * Dev Tools
+  * Refactoring tools
+    * Mono2Micro
+      * [Mono2Micro documentation](https://www.ibm.com/docs/en/mono2micro?topic=mono2micro-overview) (docs)
+      * [Using AI to refactor Java monoliths into microservices](https://www.youtube.com/watch?v=vN67fi1Yc0o) (video)
+      * [Accelerate your journey to microservices with binary analysis](https://www.youtube.com/watch?v=86tsMDmoZBA) (video)
+      * [Step-by-step instructions for Mono2Micro](https://heidloff.net/article/step-by-step-instructions-mono2micro/) (article)
+      * [Licensing for Mono2Micro](https://www.ibm.com/docs/en/mono2micro?topic=overview-licensing) (docs)
+      * [Links to trials](https://www.ibm.com/products/jsphere/tools) (ibm.com)
+
+
 * User questions to answer:
   * What should I know before I start?
   * What are the steps?
@@ -209,16 +226,6 @@ See [Other resources](#other-resources) for more help.
   * Which app should I start with?
   * What else should I do after the scan? (like, get workstation set up in IDE)
   * How should I handle dependencies?
-
-
-* AMA, Dev Tools, WCA4J...
-  * [Application Modernization Accelerator](https://www.ibm.com/docs/en/ama) (docs)
-  * [AMA update and demo (Application Modernization Accelerator)](https://community.ibm.com/community/user/viewdocument/ama-update-and-demo-application-mo?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
-  * Dev Tools
-  * WCA4J
-![Diagram showing the tools.](https://github.com/user-attachments/assets/59e63e66-fa22-4a8b-b3e7-a05788aa4187)
-
-
 * Recommended order of steps and what to look out for ([issue](https://github.com/WASdev/websphere-and-liberty/issues/36))
   * eg migrate then update Java version, types of issues the migration report covers and what it doesn't, where to start when you receive the report)
 * Matrix of Liberty features with levels of other IBM products ([issue](https://github.com/WASdev/websphere-and-liberty/issues/17))
