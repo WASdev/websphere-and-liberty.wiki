@@ -216,7 +216,8 @@ See [Other resources](#other-resources) for more help.
   * [AMA update and demo (Application Modernization Accelerator)](https://community.ibm.com/community/user/viewdocument/ama-update-and-demo-application-mo?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
   * Dev Tools
   * WCA4J
-![alt](https://github.com/user-attachments/assets/70a09a31-80f2-4b12-a396-5d000685c7a6)
+![Diagram showing the tools.](https://github.com/user-attachments/assets/59e63e66-fa22-4a8b-b3e7-a05788aa4187)
+
 
 * Recommended order of steps and what to look out for ([issue](https://github.com/WASdev/websphere-and-liberty/issues/36))
   * eg migrate then update Java version, types of issues the migration report covers and what it doesn't, where to start when you receive the report)
