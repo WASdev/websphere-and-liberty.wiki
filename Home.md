@@ -392,5 +392,3 @@ Each link is labelled to indicate its format:
 * _article_: article on non-IBM website
 * _internal_: currently IBM-internal only
 * _wip_: work in progress
-
-<img referrerpolicy="no-referrer-when-downgrade" src="https://static.scarf.sh/a.png?x-pxid=43229e3f-c387-42e8-926a-b07461080d24"&page=wiki-home />
