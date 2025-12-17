@@ -97,15 +97,7 @@ Deployment options:
 
 ## Operational differences
 
-* Overview of operational differences between WebSphere and Liberty ([issue](https://github.com/WASdev/websphere-and-liberty/issues/32)) Cover the following topics at a high level:
-  * Administrative interfaces (admin console, wsadmin scripting) 
-  * VM vs container deployment
-  * Scaling
-  * Failover
-  * Centralized management
-  * etc? (see for list of topics [Demystifying Liberty for WebSphere administrators](https://developer.ibm.com/articles/demystifying-liberty-websphere-admins/) (article with embedded videos))
-
-(Provide links out to detailed instructions in later sections.)
+* [Demystifying Liberty for WebSphere administrators](https://developer.ibm.com/articles/demystifying-liberty-websphere-admins/) (article with embedded videos))
 
 ## Application framework differences
 
