@@ -19,6 +19,7 @@ If there is something missing from the wiki, or you have information that would 
   * [EASeJ](https://www.ibm.com/docs/en/ease) (docs)
   * [EAR](https://www.ibm.com/docs/en/ear) (docs)
 * Liberty downloads and licensing options and guidance ([issue](https://github.com/WASdev/websphere-and-liberty/issues/29))
+* [Liberty support for Java SE 8 until December 2030](https://community.ibm.com/community/user/blogs/macdara-butler/2025/11/13/liberty-java-8-support)
 
 ## Why Liberty
 
