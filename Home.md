@@ -28,7 +28,7 @@ If there is something missing from the wiki, or you have information that would 
 * Operations:
   * [Effortless updates require a zero-migration policy](https://foojay.io/today/effortless-updates-zero-migration/) (article)
   * [Zero migration](https://openliberty.io/docs/latest/zero-migration-architecture.html) (OL docs)
-  * Grace's performance article based on Vijay's TechXchange talk ([issue](https://github.com/WASdev/websphere-and-liberty/issues/30))
+  * [Achieve high performance Java applications with IBM Semeru Runtimes and Open Liberty](https://developer.ibm.com/articles/j-java-performance/)
 * Developers:
   * [Five Java Developer Must-Haves for Ultra-Fast Startup Solutions](https://dzone.com/articles/five-java-developer-must-haves-for-ultra-fast-star) (article)
   * [Java Virtual Threads: A Case Study](https://www.infoq.com/articles/java-virtual-threads-a-case-study/) (article)
