@@ -105,7 +105,7 @@ Deployment options:
 * Overview of application framework differences ([issue](https://github.com/WASdev/websphere-and-liberty/issues/33)) Cover the following topics at a high level:
   * Java SE versions
   * Java EE / Jakarta EE versions
-  * Remote transaction propagation between remote EJBs
+  * [Remote transaction propagation between remote EJBs](https://community.ibm.com/community/user/blogs/laura-cowen1/2025/09/12/transaction-propagation-on-liberty)
   * ? Other things likely to be flagged by binary scanner?
   * Spring and Spring Boot on Liberty
 
@@ -232,12 +232,12 @@ What to do when, suggested sequence of steps
 * Transaction management
 * Managing Deployment Scripts without WAS ND 
 * Deploying Liberty on VM’s (Collectives or HTTP Proxy) 
-* Remote transaction propagation between Remote EJB’s not supported
+* [Remote transaction propagation between Remote EJBs](https://community.ibm.com/community/user/blogs/laura-cowen1/2025/09/12/transaction-propagation-on-liberty)
 
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Transaction management** |[add resources here] |
-| **Transaction Propagation between Remote EJB’s not supported**   | [Transaction propagation on Liberty](https://community.ibm.com/community/user/blogs/laura-cowen1/2025/09/12/transaction-propagation-on-liberty) (article) | 
+| **Transaction Propagation between Remote EJBs**   | [Transaction propagation on Liberty](https://community.ibm.com/community/user/blogs/laura-cowen1/2025/09/12/transaction-propagation-on-liberty) (article) | 
 | How to migrate SOAP endpoints using JAX-RPC? | [Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video) |
 | How to migrate authentication using DatabaseServerLoginModule? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/48)) |
 | How to validate migrated Filenet connections? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/49)) |
