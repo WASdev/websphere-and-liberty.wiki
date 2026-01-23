@@ -1,12 +1,12 @@
-This wiki provides a collection of links to information about how to migrate a WebSphere Application Server application to run on [Liberty](https://www.ibm.com/products/liberty).
+This knowledge base provides a collection of links to information about how to migrate a WebSphere Application Server application to run on [Liberty](https://www.ibm.com/products/liberty).
 
-The wiki is managed and curated by [Laura Cowen](https://github.com/lauracowen), Technical Content Strategist and Developer Advocate at IBM. Contributions and feedback are welcome from WebSphere users and subject matter experts.
+The knowledge base is managed and curated by [Laura Cowen](https://github.com/lauracowen), Technical Content Strategist and Developer Advocate at IBM. Contributions and feedback are welcome from WebSphere users and subject matter experts.
 
-For more info about the wiki aims and how to contribute, see the [README](https://github.com/WASdev/websphere-and-liberty).
+For more info about the knowledge base aims and how to contribute, see the [README](https://github.com/WASdev/websphere-and-liberty).
 
 To search for information, use your browser's search in page feature (CTRL+F).
 
-If there is something missing from the wiki, or you have information that would answer a question on the wiki, please [raise an issue](https://github.com/WASdev/websphere-and-liberty/issues/new).
+If there is something missing, or you have information that would answer a question on the knowledge base, please [raise an issue](https://github.com/WASdev/websphere-and-liberty/issues/new).
 
 
 # Liberty overview
