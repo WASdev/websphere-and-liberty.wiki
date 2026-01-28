@@ -171,9 +171,9 @@ See [Other resources](#other-resources) for more help.
   * eg migrate then update Java version, types of issues the migration report covers and what it doesn't, where to start when you receive the report)
 * Matrix of Liberty features with levels of other IBM products ([issue](https://github.com/WASdev/websphere-and-liberty/issues/17))
 
+# How to migrate to Liberty
 
-
-# How to migrate operations to Liberty
+## How to migrate operations to Liberty
 
 * What to do when, suggested sequence of steps ([issue](https://github.com/WASdev/websphere-and-liberty/issues/36))
 
@@ -222,7 +222,7 @@ Enable hardware cryptography | [Java 8](https://www.ibm.com/support/pages/node/6
 | How to update deployment pipelines for Liberty? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/46)) |
 
 
-# How to migrate applications to run on Liberty
+## How to migrate applications to run on Liberty
 
 Tips: sequence and “how” for known cases
 What to do when, suggested sequence of steps 
@@ -237,7 +237,8 @@ What to do when, suggested sequence of steps
 | Topic | Resources available (description, link, and type)|
 | --- | --- |
 | Issues to look out for, differences between WebSphere and Liberty and how to handle them -  **Transaction management** |[add resources here] |
-| **Transaction Propagation between Remote EJBs**   | [Transaction propagation on Liberty](https://community.ibm.com/community/user/blogs/laura-cowen1/2025/09/12/transaction-propagation-on-liberty) (article) | 
+| Transaction propagation between remote EJBs   | [Transaction propagation on Liberty](https://community.ibm.com/community/user/blogs/laura-cowen1/2025/09/12/transaction-propagation-on-liberty) (article) | 
+| How to do EJB lookups  | [Binding remote EJB names with Liberty](https://stackoverflow.com/questions/79555723/binding-remote-ejb-names-with-liberty) (forum) | 
 | How to migrate SOAP endpoints using JAX-RPC? | [Automating JAX-RPC source code migration](https://community.ibm.com/community/user/viewdocument/20250109-cab-session-automating-j?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video) |
 | How to migrate authentication using DatabaseServerLoginModule? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/48)) |
 | How to validate migrated Filenet connections? | ([issue](https://github.com/WASdev/websphere-and-liberty/issues/49)) |
@@ -320,5 +321,6 @@ Each link is labelled to indicate its format:
 * _slides_: various presentation slides
 * _video_: video on YouTube or IBM site
 * _article_: article on non-IBM website
+* _forum_: Q & A site, such as StackOverflow
 * _internal_: currently IBM-internal only
 * _wip_: work in progress
