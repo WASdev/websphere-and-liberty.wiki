@@ -144,9 +144,11 @@ See [Other resources](#other-resources) for more help.
 * [Migration info in WebSphere docs](https://www.ibm.com/docs/en/was-liberty/base?topic=migrating-applications-liberty) (docs)
 * Scanning estate and choosing an application for migration, create migration plan ([issue](https://github.com/WASdev/websphere-and-liberty/issues/34))
 * Follow migration plan in AMA (show examples or what it provides); "I've got the AMA bundle, what do I do with it?" ([issue](https://github.com/WASdev/websphere-and-liberty/issues/35))
+
+## Tools to help you migrate to Liberty
+  
 * Tools to help you migrate to Liberty ([issue](https://github.com/WASdev/websphere-and-liberty/issues/9))
 ![Diagram showing the tools.](https://github.com/user-attachments/assets/59e63e66-fa22-4a8b-b3e7-a05788aa4187)
-  * Modernization tools
     * Application Modernization Accelerator (AMA)
       * [Application Modernization Accelerator documentation](https://www.ibm.com/docs/en/ama) (docs)
       * [AMA update and demo (Application Modernization Accelerator)](https://community.ibm.com/community/user/viewdocument/ama-update-and-demo-application-mo?CommunityKey=1348d157-c61b-417f-928a-179c3d0ffccb&tab=librarydocuments) (video)
