@@ -131,7 +131,11 @@ See [Other resources](#other-resources) for more help.
 
 # Planning a migration
 
-* [What is application modernization? (concepts on ibm.com)](https://www.ibm.com/think/topics/application-modernization)
+When planning modernization of an existing application, take it step-by-step to minimize risks and extract value sooner. For example, you can get the application running on Liberty on a VM or in a container first, then tackle other changes to the application code when that's working. Any refactoring of the application (for example decomposing a monolith into microservices) can be a last step and only if it benefits the evolution of the application or workload in question. If you do intend to refactor an application into microservices, those microservices can still run on Liberty.
+
+* [Accelerating the application containerization journey](https://www.ibm.com/think/insights/accelerating-application-containerization-journey)
+* [Containerization of legacy applications](https://developer.ibm.com/articles/containerization-of-legacy-applications/)
+* [Modernizing runtimes with Liberty](https://ibm-cloud-architecture.github.io/modernization-playbook/applications/liberty/)
 * [Java Application Modernization Playbook](https://ibm.github.io/app-mod-journey/tree/index.html)
 * [Tour of App Mod Playbook](https://www.youtube.com/watch?v=iyLrL-S0UjM) (video)
 * [Getting started with application modernization](https://developer.ibm.com/learningpaths/get-started-application-modernization/) (IBM Developer; needs updating)
